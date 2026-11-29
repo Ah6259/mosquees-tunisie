@@ -49,7 +49,7 @@
 <meta property="og:url" content="https://mosquees.clicvia.com/ko/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=20261128a">
+<link rel="stylesheet" href="../assets/style.css?v=20261129a">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://mosquees.clicvia.com/#site", "name": "Mosquées en Tunisie", "alternateName": ["Mosquées de Tunisie et du monde", "مساجد تونس والعالم", "Mosques of Tunisia and the world"], "url": "https://mosquees.clicvia.com/", "inLanguage": ["fr", "ar", "en", "tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"], "description": "Carte gratuite des mosquées et salles de prière de Tunisie et du monde (OpenStreetMap, Wikidata), histoire et photos des grandes mosquées.", "publisher": {"@id": "https://clicvia.com/#organisation"}}, {"@type": "Organization", "@id": "https://clicvia.com/#organisation", "name": "Clicvia", "url": "https://clicvia.com/", "sameAs": ["https://www.facebook.com/1327283777142447"]}]}
 </script>
@@ -60,10 +60,10 @@
 {"@type":"Question","name":"Une mosquée manque sur la carte : comment l'ajouter ?","acceptedAnswer":{"@type":"Answer","text":"Touchez « Signaler une mosquée ou une salle de prière », placez le repère sur la carte, confirmez la position et envoyez. Le lieu est publié automatiquement en moins de deux heures, « à confirmer » jusqu'à ce qu'un autre visiteur le confirme."}}
 ]}
 </script>
-<script src="../assets/l/ko.js?v=20261128a"></script>
-<script src="../assets/page.js?v=20261128a"></script>
-<script src="../assets/recitation.js?v=20261128a"></script>
-<script src="../assets/avis.js?v=20261128a" defer></script>
+<script src="../assets/l/ko.js?v=20261129a"></script>
+<script src="../assets/page.js?v=20261129a"></script>
+<script src="../assets/recitation.js?v=20261129a"></script>
+<script src="../assets/avis.js?v=20261129a" defer></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -91,13 +91,13 @@
     <label class="mq-q-etiquette" for="mq-q"><span data-l="en">모스크 또는 도시 검색</span></label>
     <div class="mq-recherche">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <input id="mq-q" type="search" autocomplete="off" maxlength="60" data-ph-fr="Ex. Zitouna, Kairouan, Sousse…" data-ph-ar="مثال: الزيتونة، القيروان، جامع الرحمة…" data-ph-en="E.g. Zitouna, Kairouan, Sousse…" placeholder="Ex. Zitouna, Kairouan, Sousse…">
+      <input id="mq-q" type="search" autocomplete="off" maxlength="60" data-ph-fr="Ex. Zitouna, Kairouan, Sousse…" data-ph-ar="مثال: الزيتونة، القيروان، جامع الرحمة…" data-ph-en="E.g. Zitouna, Kairouan, Sousse…" placeholder="예: 지투나, 카이로우안, 수스…">
     </div>
     <div class="mq-filtres" id="mq-filtres"></div>
     <p class="mq-ligne"><button type="button" class="btn-principal mq-autour" id="mq-autour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg><span data-l="en">내 주변</span></button> <span id="mq-autour-txt" class="aide"></span></p>
     <!-- le monde entier est sur la carte (demande d'Ahmed du 09/10/2026 : que les visiteurs le voient) -->
     <div class="monde-bande" id="mq-monde"><p class="monde-titre"><span aria-hidden="true">🌍</span> <b><span data-l="en">전 세계가 지도에 있습니다</span></b></p><p class="monde-txt"><span data-l="en">튀니지 밖의 지역: 위 검색창에 도시 이름을 입력하거나 예시를 누르세요.</span></p><p class="monde-ex"><span class="monde-ex-t"><span data-l="en">예:</span></span> <button type="button" class="chipbtn" data-ville-ex="Mecca, Saudi Arabia"><span data-l="en">메카</span></button><button type="button" class="chipbtn" data-ville-ex="Istanbul, Turkey"><span data-l="en">이스탄불</span></button><button type="button" class="chipbtn" data-ville-ex="Paris, France"><span data-l="en">파리</span></button><button type="button" class="chipbtn" data-ville-ex="Cairo, Egypt"><span data-l="en">카이로</span></button><button type="button" class="chipbtn monde-vue" data-monde-vue><span aria-hidden="true">🌍</span> <span data-l="en">세계 보기</span></button></p></div>
-    <div id="mq-carte" class="mq-carte" role="region" aria-label="Carte des mosquées de Tunisie"></div>
+    <div id="mq-carte" class="mq-carte" role="region" aria-label="튀니지 모스크 지도" data-aria-ar="خريطة مساجد تونس" data-aria-en="Map of mosques in Tunisia" data-aria-fr="Carte des mosquées de Tunisie"></div>
     <p id="mq-zone" class="aide mq-zone" role="status" aria-live="polite"></p>
     <p id="mq-pays" class="mq-pays" hidden></p>
     <p id="mq-info" class="aide mq-info" role="status" aria-live="polite"></p>
@@ -170,10 +170,10 @@
         </div>
       </fieldset>
       <label class="avis-etiquette" for="avis-message"><span data-l="en">메시지</span></label>
-      <textarea id="avis-message" name="message" required maxlength="1000" rows="4" data-ph-fr="Ce qui vous plaît, ce qui manque, une erreur à corriger…" data-ph-ar="ما يعجبك، ما ينقص، خطأ يجب تصحيحه…" data-ph-en="What you like, what's missing, a mistake to fix…"></textarea>
+      <textarea id="avis-message" name="message" required maxlength="1000" rows="4" data-ph-fr="Ce qui vous plaît, ce qui manque, une erreur à corriger…" data-ph-ar="ما يعجبك، ما ينقص، خطأ يجب تصحيحه…" data-ph-en="What you like, what&#x27;s missing, a mistake to fix…" placeholder="마음에 드는 점, 부족한 점, 고쳐야 할 오류…"></textarea>
       <span class="avis-compte" id="avis-compte" aria-live="off">0 / 1000</span>
       <label class="avis-etiquette" for="avis-email"><span data-l="en">이메일 (필수, 답변을 위해)</span></label>
-      <input type="email" id="avis-email" name="email" autocomplete="email" required maxlength="200" data-ph-fr="nom@example.com" data-ph-ar="nom@example.com" data-ph-en="name@example.com">
+      <input type="email" id="avis-email" name="email" autocomplete="email" required maxlength="200" data-ph-fr="nom@example.com" data-ph-ar="nom@example.com" data-ph-en="name@example.com" placeholder="name@example.com">
       <input type="hidden" name="site" value="Mosquées en Tunisie">
       <input type="hidden" name="page" value="">
       <input type="hidden" name="_subject" value="Avis — Mosquées en Tunisie">
@@ -189,7 +189,7 @@
 <!-- Signaler un lieu de prière : envoyé au même Google Forms que les prix du site des eaux (format LIEU-PRIERE) ; tools/lieux_priere.py décide et publie -->
 <div class="help-pop" id="mq-sig-pop" role="dialog" aria-modal="true" aria-labelledby="mq-sig-titre" hidden>
   <div class="help-box">
-    <button type="button" class="help-close" id="mq-sig-fermer" aria-label="Fermer">×</button>
+    <button type="button" class="help-close" id="mq-sig-fermer" aria-label="닫기" data-aria-ar="إغلاق" data-aria-en="Close" data-aria-fr="Fermer">×</button>
     <h2 id="mq-sig-titre">📍 <span data-l="en">모스크 또는 기도실 제보하기</span></h2>
     <p class="help-src mq-sig-intro"><span data-l="en">지도에 없는 모스크, 역·병원·대학·쇼핑센터의 기도실… 다른 사람들이 기도할 곳을 찾을 수 있도록 도와주세요. 자동 확인을 거친 뒤 장소가 지도에 게시되며, 다른 방문자가 확인할 때까지 '확인 대기'로 표시됩니다.</span></p>
     <form id="mq-form" novalidate>
@@ -199,7 +199,7 @@
             <option value="mosquee" data-fr="Mosquée" data-ar="مسجد / جامع" data-en="Mosque">Mosquée</option>
             <option value="salle" data-fr="Salle de prière" data-ar="مصلّى" data-en="Prayer room">Salle de prière</option></select></label>
         <label><span data-l="en">이름 또는 주변 표지</span>
-          <input id="mq-nom" type="text" maxlength="60" data-ph-fr="Facultatif" data-ph-ar="اختياري" data-ph-en="Optional" placeholder="Facultatif"></label>
+          <input id="mq-nom" type="text" maxlength="60" data-ph-fr="Facultatif" data-ph-ar="اختياري" data-ph-en="Optional" placeholder="선택 사항"></label>
       </div>
       <div class="mq-geo">
         <div class="geo-row">
@@ -207,7 +207,7 @@
           <span class="geo-status" id="mq-pos-txt" role="status"></span>
         </div>
         <p class="geo-hint"><span data-l="en">자동으로 잡힌 위치가 항상 정확하지는 않습니다. 표시를 옮기거나 지도를 눌러 예배 장소 입구에 맞춘 뒤 확인해 주세요.</span></p>
-        <div class="geo-map" id="mq-sig-carte" role="region" aria-label="Carte pour placer le lieu de prière"></div>
+        <div class="geo-map" id="mq-sig-carte" role="region" aria-label="예배 장소를 표시할 지도" data-aria-ar="خريطة لتحديد مكان المصلّى" data-aria-en="Map to place the prayer place" data-aria-fr="Carte pour placer le lieu de prière"></div>
         <button type="button" class="chipbtn geo-confirm" id="mq-pos-ok">✔ <span data-l="en">이 위치 확인</span></button>
       </div>
       <input type="hidden" id="mq-pos">
@@ -222,8 +222,8 @@
   </div>
 </div>
 <footer id="pied"></footer>
-<script src="../assets/charge-carte.js?v=20261128a" data-scripts="../donnees/lieux.js|../donnees/signales.js|../donnees/monde_carte.js|infos.js|mosquees.js"></script>
-<script src="../assets/pages.js?v=20261128a"></script>
+<script src="../assets/charge-carte.js?v=20261129a" data-scripts="../donnees/lieux.js|../donnees/signales.js|../donnees/monde_carte.js|infos.js|mosquees.js"></script>
+<script src="../assets/pages.js?v=20261129a"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

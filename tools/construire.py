@@ -27,7 +27,7 @@ import lastmod  # noqa: E402  (dates honnêtes du plan du site, outil commun, 25
 import gouvernorats  # noqa: E402  (gouvernorat de chaque lieu d'après sa position, 28/11/2026)
 
 PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"   # 1 pixel transparent (diaporama, 19/11/2026)
-VERSION = "20261128a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261129a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 def titre_seo(t, maxi=70):
@@ -641,7 +641,7 @@ def page_liste(lieux, pages, photos):
         lis = "".join(
             f'<li><a href="../{p}">{noms_spans(l["noms"]) or esc(nom_principal(l["noms"]))}</a>'
             f'{" <small>" + str(l["fiche"]["annee"]) + "</small>" if l["fiche"].get("annee") else ""}'
-            f'{" <i class=" + chr(34) + "mq-pastille" + chr(34) + " title=" + chr(34) + "photo" + chr(34) + "></i>" if l["fiche"].get("photo") else ""}</li>'
+            f'{" <i class=" + chr(34) + "mq-pastille" + chr(34) + " title=" + chr(34) + "photo" + chr(34) + " data-title-ar=" + chr(34) + "صورة" + chr(34) + " data-title-en=" + chr(34) + "photo" + chr(34) + "></i>" if l["fiche"].get("photo") else ""}</li>'
             for l, p, v in items)
         groupes.append(f'<section class="mq-groupe"><h3>{h}</h3><ul class="mq-liens mq-noms">{lis}</ul></section>')
     # recherche (23/10/2026) : liste tunisienne filtrée + grandes mosquées du monde (Wikidata) ; QID -> notre page
@@ -681,7 +681,7 @@ def page_liste(lieux, pages, photos):
 </main>"""
     ecrire("grandes-mosquees/index.html", document("grandes-mosquees/index.html",
            "Grandes mosquées et mosquées historiques de Tunisie (photos, histoire) | Mosquées en Tunisie",
-           "Zitouna, Grande Mosquée de Kairouan, Sousse, Mahdia, Sfax, Testour… et toutes les mosquées historiques de Tunisie : photos, histoire, architecture et liens. جوامع تونس الكبرى والتاريخية.",
+           "Zitouna, Grande Mosquée de Kairouan, Sousse, Mahdia, Sfax, Testour… et toutes les mosquées historiques de Tunisie : photos, histoire, architecture et liens.",
            corps, tete=[f"trad/{page}.js"], bas=["assets/fiche.js", "donnees/monde_carte.js", "assets/recherche.js", "assets/pages.js"]))
     return len(autres)
 

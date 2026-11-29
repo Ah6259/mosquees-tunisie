@@ -49,7 +49,7 @@
 <meta property="og:url" content="https://mosquees.clicvia.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261128a">
+<link rel="stylesheet" href="assets/style.css?v=20261129a">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://mosquees.clicvia.com/#site", "name": "Mosquées en Tunisie", "alternateName": ["Mosquées de Tunisie et du monde", "مساجد تونس والعالم", "Mosques of Tunisia and the world"], "url": "https://mosquees.clicvia.com/", "inLanguage": ["fr", "ar", "en", "tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"], "description": "Carte gratuite des mosquées et salles de prière de Tunisie et du monde (OpenStreetMap, Wikidata), histoire et photos des grandes mosquées.", "publisher": {"@id": "https://clicvia.com/#organisation"}}, {"@type": "Organization", "@id": "https://clicvia.com/#organisation", "name": "Clicvia", "url": "https://clicvia.com/", "sameAs": ["https://www.facebook.com/1327283777142447"]}]}
 </script>
@@ -60,11 +60,11 @@
 {"@type":"Question","name":"Une mosquée manque sur la carte : comment l'ajouter ?","acceptedAnswer":{"@type":"Answer","text":"Touchez « Signaler une mosquée ou une salle de prière », placez le repère sur la carte, confirmez la position et envoyez. Le lieu est publié automatiquement en moins de deux heures, « à confirmer » jusqu'à ce qu'un autre visiteur le confirme."}}
 ]}
 </script>
-<script src="assets/langues.js?v=20261128a"></script>
-<script src="assets/trad/accueil.js?v=20261128a"></script>
-<script src="assets/page.js?v=20261128a"></script>
-<script src="assets/recitation.js?v=20261128a"></script>
-<script src="assets/avis.js?v=20261128a" defer></script>
+<script src="assets/langues.js?v=20261129a"></script>
+<script src="assets/trad/accueil.js?v=20261129a"></script>
+<script src="assets/page.js?v=20261129a"></script>
+<script src="assets/recitation.js?v=20261129a"></script>
+<script src="assets/avis.js?v=20261129a" defer></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -98,7 +98,7 @@
     <p class="mq-ligne"><button type="button" class="btn-principal mq-autour" id="mq-autour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg><span data-l="fr">Autour de moi</span><span data-l="ar">حولي</span><span data-l="en">Near me</span></button> <span id="mq-autour-txt" class="aide"></span></p>
     <!-- le monde entier est sur la carte (demande d'Ahmed du 09/10/2026 : que les visiteurs le voient) -->
     <div class="monde-bande" id="mq-monde"><p class="monde-titre"><span aria-hidden="true">🌍</span> <b><span data-l="fr">Le monde entier est sur la carte</span><span data-l="ar">العالم كله على الخريطة</span><span data-l="en">The whole world is on the map</span></b></p><p class="monde-txt"><span data-l="fr">Ailleurs qu'en Tunisie : tapez une ville dans la recherche ci-dessus, ou touchez un exemple.</span><span data-l="ar">خارج تونس: اكتب اسم مدينة في خانة البحث أعلاه، أو المس مثالًا.</span><span data-l="en">Outside Tunisia: type a town in the search box above, or tap an example.</span></p><p class="monde-ex"><span class="monde-ex-t"><span data-l="fr">Exemples :</span><span data-l="ar">أمثلة:</span><span data-l="en">Examples:</span></span> <button type="button" class="chipbtn" data-ville-ex="Mecca, Saudi Arabia"><span data-l="fr">La Mecque</span><span data-l="ar">مكة المكرمة</span><span data-l="en">Mecca</span></button><button type="button" class="chipbtn" data-ville-ex="Istanbul, Turkey"><span data-l="fr">Istanbul</span><span data-l="ar">إسطنبول</span><span data-l="en">Istanbul</span></button><button type="button" class="chipbtn" data-ville-ex="Paris, France"><span data-l="fr">Paris</span><span data-l="ar">باريس</span><span data-l="en">Paris</span></button><button type="button" class="chipbtn" data-ville-ex="Cairo, Egypt"><span data-l="fr">Le Caire</span><span data-l="ar">القاهرة</span><span data-l="en">Cairo</span></button><button type="button" class="chipbtn monde-vue" data-monde-vue><span aria-hidden="true">🌍</span> <span data-l="fr">Voir le monde</span><span data-l="ar">عرض العالم</span><span data-l="en">See the world</span></button></p></div>
-    <div id="mq-carte" class="mq-carte" role="region" aria-label="Carte des mosquées de Tunisie"></div>
+    <div id="mq-carte" class="mq-carte" role="region" aria-label="Carte des mosquées de Tunisie" data-aria-ar="خريطة مساجد تونس" data-aria-en="Map of mosques in Tunisia"></div>
     <p id="mq-zone" class="aide mq-zone" role="status" aria-live="polite"></p>
     <p id="mq-pays" class="mq-pays" hidden></p>
     <p id="mq-info" class="aide mq-info" role="status" aria-live="polite"></p>
@@ -190,7 +190,7 @@
 <!-- Signaler un lieu de prière : envoyé au même Google Forms que les prix du site des eaux (format LIEU-PRIERE) ; tools/lieux_priere.py décide et publie -->
 <div class="help-pop" id="mq-sig-pop" role="dialog" aria-modal="true" aria-labelledby="mq-sig-titre" hidden>
   <div class="help-box">
-    <button type="button" class="help-close" id="mq-sig-fermer" aria-label="Fermer">×</button>
+    <button type="button" class="help-close" id="mq-sig-fermer" aria-label="Fermer" data-aria-ar="إغلاق" data-aria-en="Close">×</button>
     <h2 id="mq-sig-titre">📍 <span data-l="fr">Signaler une mosquée ou une salle de prière</span><span data-l="ar">أضف مسجدًا أو مصلّى</span><span data-l="en">Report a mosque or prayer room</span></h2>
     <p class="help-src mq-sig-intro"><span data-l="fr">Une mosquée qui manque sur la carte, une salle de prière dans une gare, un hôpital, une université, un centre commercial… Aidez les autres à trouver où prier. Après une vérification automatique, le lieu est publié sur la carte, « à confirmer » jusqu'à ce qu'un autre visiteur le confirme.</span><span data-l="ar">مسجد غير موجود على الخريطة، مصلّى في محطة أو مستشفى أو جامعة أو مركز تجاري… ساعد غيرك على معرفة أين يصلّي. بعد تثبّت آلي، يُنشر المكان على الخريطة « في انتظار التأكيد » حتى يؤكّده زائر آخر.</span><span data-l="en">A mosque missing from the map, a prayer room in a station, a hospital, a university, a shopping centre… Help others find where to pray. After an automatic check, the place is published on the map, marked “to be confirmed” until another visitor confirms it.</span></p>
     <form id="mq-form" novalidate>
@@ -208,7 +208,7 @@
           <span class="geo-status" id="mq-pos-txt" role="status"></span>
         </div>
         <p class="geo-hint"><span data-l="fr">La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'entrée du lieu de prière, puis confirmez.</span><span data-l="ar">الموقع الآلي ليس دقيقًا دائمًا: حرّك العلامة (أو المس الخريطة) لوضعها على مدخل مكان الصلاة، ثم أكّد.</span><span data-l="en">Automatic positioning is not always accurate: drag the marker (or tap the map) onto the entrance of the place of prayer, then confirm.</span></p>
-        <div class="geo-map" id="mq-sig-carte" role="region" aria-label="Carte pour placer le lieu de prière"></div>
+        <div class="geo-map" id="mq-sig-carte" role="region" aria-label="Carte pour placer le lieu de prière" data-aria-ar="خريطة لتحديد مكان المصلّى" data-aria-en="Map to place the prayer place"></div>
         <button type="button" class="chipbtn geo-confirm" id="mq-pos-ok">✔ <span data-l="fr">Confirmer cette position</span><span data-l="ar">أكّد هذا الموقع</span><span data-l="en">Confirm this position</span></button>
       </div>
       <input type="hidden" id="mq-pos">
@@ -223,8 +223,8 @@
   </div>
 </div>
 <footer id="pied"></footer>
-<script src="assets/charge-carte.js?v=20261128a" data-scripts="../donnees/lieux.js|../donnees/signales.js|../donnees/monde_carte.js|infos.js|mosquees.js"></script>
-<script src="assets/pages.js?v=20261128a"></script>
+<script src="assets/charge-carte.js?v=20261129a" data-scripts="../donnees/lieux.js|../donnees/signales.js|../donnees/monde_carte.js|infos.js|mosquees.js"></script>
+<script src="assets/pages.js?v=20261129a"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

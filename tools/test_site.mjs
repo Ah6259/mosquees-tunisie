@@ -811,5 +811,61 @@ check("aucun secret ni clé dans les fichiers publiés", !/AIza|ghp_|github_pat_
       || !d.querySelector('#pied a[href$="clicvia.com/conditions/"], #pied a[href$="/en/conditions/"], #pied a[href$="/ar/conditions/"]')) ko.push("video/"); }
   check(`liens « Confidentialité » / « Conditions d'utilisation » (clicvia.com, dans la langue de la page) dans le pied de chaque sorte de page ${ko.slice(0, 4).join(" ")}`, !ko.length);
 }
+// UNE PAGE = UNE SEULE LANGUE, Y COMPRIS LES TEXTES CACHÉS (règle commune § 73, 29/11/2026 ; défauts vus en ligne : aria-label « Carte des
+// mosquées de Tunisie » et alt / aria-label des fiches (nom FRANÇAIS de la mosquée) sur ar/ et dans les 19 autres langues) : sur TOUTES les
+// pages construites, <title> (page et SVG), alt, aria-label, title, placeholder et meta (description, og, twitter) : page non arabe = aucune
+// lettre arabe (hors élément marqué lang="…", bouton de langue, et nom arabe cité par un titre / une description et écrit dans le texte
+// visible : résumés Wikipédia) ; l'ourdou s'écrit en lettres arabes : non lu ; page arabe = aucune phrase française ; et une page d'une autre
+// langue ne garde ni un texte d'interface français qui a sa traduction ni le nom français de la mosquée quand la page a un nom dans sa langue.
+{
+  const ARABE = /[؀-ۿ]/;
+  const PETITS = /^(le|la|les|des|du|de|une|un|pour|avec|sur|dans|ou|et|au|aux|vos|votre|voir|par|est|en)$/i;
+  const phraseFr = v => { const t = v.replace(/&[a-z#0-9]+;/gi, " "); if (ARABE.test(t)) return false;
+    const m = t.match(/[A-Za-zÀ-ÿ’']{2,}/g) || []; return m.length >= 3 && m.some(w => PETITS.test(w)) && /[a-zàâçéèêëîïôûù]{3}/.test(t); };
+  const dec = v => v.replace(/&#x27;|&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+  const sansCode = h => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "");
+  const caches = h => { const out = [], sans = sansCode(h);
+    for (const m of sans.matchAll(/<title\b([^>]*)>([^<]*)<\/title>/g)) if (!/\blang="/.test(m[1])) out.push(["title", m[2]]);
+    for (const m of sans.matchAll(/<[a-zA-Z][^<>]*>/g)) { const b = m[0];
+      if (/\slang="/.test(b) && !/^<html\b/i.test(b)) continue;
+      if (/class="[^"]*\b(?:langue-btn|lang-btn|btn-langue|langues?)\b|\shreflang=|data-autre-langue|href="[^"]*(?:(?:^|\/)ar\/|[?&]lang=)/.test(b)) continue;
+      for (const a of b.matchAll(/\s(alt|aria-label|title|placeholder)="([^"]*)"/g)) out.push([a[1], dec(a[2])]);
+      if (/^<meta\b/.test(b) && /(?:name|property)="(?:description|og:title|og:description|og:image:alt|twitter:title|twitter:description)"/.test(b)) {
+        const c = b.match(/\scontent="([^"]*)"/); if (c) out.push(["meta", dec(c[1])]); } }
+    return out; };
+  const nomFr = h => { const m = (h.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "";
+    const s = m.match(/<span[^>]*data-n?l="fr"[^>]*>([^<]*)<\/span>/); return s ? dec(s[1]).replace(/\s+/g, " ").trim() : ""; };
+  const nomDe = (h, l) => { const m = (h.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "";
+    if (/data-nl="/.test(m)) { const s = m.match(new RegExp(`<span[^>]*data-nl="${l}"[^>]*>([^<]*)</span>`)); return s ? dec(s[1]).trim() : ""; }
+    return dec(m.replace(/<[^>]+>/g, "")).replace(/[⁦-⁩‎‏]/g, "").replace(/\s+/g, " ").trim(); };
+  const FR = new Set(JSON.parse(lire("tools/langues_plus/_francais.json")).ui);
+  const dico = {};
+  const tradDe = l => dico[l] ??= (() => { try { const t = lire(`assets/l/${l}.js`); return JSON.parse(t.slice(t.indexOf("= ") + 2).replace(/;\s*$/, "")); } catch (e) { return {}; } })();
+  const ko = [], nonTraduits = [];
+  for (const p of PAGES) {
+    const h = lire(p), lang = (h.match(/<html[^>]*\slang="([^"]+)"/) || [])[1] || "";
+    if (lang === "ur") continue;
+    let visible = null;
+    const l = langueDe(p), pfr = l === "fr" ? "" : p.slice(l.length + 1);
+    const nf = l !== "fr" && PAGES.includes(pfr) ? nomFr(lire(pfr)) : "", nl = nf ? nomDe(h, l) : "";
+    for (const [k, v0] of caches(h)) {
+      const v = v0.replace(/“[^”]*”|«[^»]*»|"[^"]*"/g, " ");
+      if (lang === "ar" ? phraseFr(v) : ARABE.test(v)) {
+        if (lang !== "ar" && (k === "title" || k === "meta")) {
+          visible ??= sansCode((h.match(/<body\b[\s\S]*$/) || [""])[0]).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+          if ((v.match(/[؀-ۿ][؀-ۿ\s]*[؀-ۿ]/g) || []).every(x => visible.includes(x.trim()))) continue;
+        }
+        ko.push(`${p} ${k} « ${v0.slice(0, 50)} »`);
+      }
+      const t = v0.trim();
+      if (l !== "fr" && k !== "title" && k !== "meta" && !/@/.test(t)) {
+        if (FR.has(t) && (["ar", "en"].includes(l) || (tradDe(l)[t] || t) !== t)) nonTraduits.push(`${p} ${k} « ${t.slice(0, 40)} »`);
+        else if (nf && t === nf && nl && nl !== nf) nonTraduits.push(`${p} ${k} nom français « ${t.slice(0, 40)} » (nom de la page : ${nl.slice(0, 30)})`);
+      }
+    }
+  }
+  check(`§ 73 : textes cachés (title, alt, aria-label, placeholder, meta) dans la langue de chaque page (${PAGES.length} pages) ${ko.slice(0, 3).join(" | ")}`, !ko.length);
+  check(`§ 73 : aucun texte caché (interface, nom de la mosquée) resté en français sur une page d'une autre langue ${nonTraduits.slice(0, 3).join(" | ")}`, !nonTraduits.length);
+}
 console.log(`\n${erreurs ? erreurs + " PROBLÈME(S)" : "TOUT PASSE"} (${total} vérifications)`);
 process.exit(erreurs ? 1 : 0);

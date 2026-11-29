@@ -215,3 +215,15 @@
   `apropos/f_chiffres` ; FONCTIONS. Tests : bloc « en chiffres » de test_site.mjs (21 accueils : sous la carte, total = lieux.js, somme du tableau,
   gouvernorats RECALCULÉS en JS d'après la position, date, monde, pas de NaN, replié, accueil toujours léger) ; le test des traductions accepte un
   texte à nombres par son modèle et les noms officiels des gouvernorats ; sabotage « nombre faux pour Sfax » dans test_sabotage.py. VERSION 20261128a.
+
+## 29/11/2026 — une page = une seule langue, y compris les textes CACHÉS (règle commune § 73, « corrige maintenant » d'Ahmed)
+- Défauts : sur ar/ (et dans les 19 autres langues), aria-label « Carte des mosquées de Tunisie », « Carte pour placer le lieu de prière », « Fermer »
+  et, sur chaque fiche, alt des photos + aria-label de la petite carte = nom FRANÇAIS de la mosquée ; og:description française de grandes-mosquees/
+  avec une phrase arabe ; title « photo » des pastilles de la liste.
+- `traduire_attributs()` de `tools/pages_langues.py` : `data-ph-ar` / `data-alt-ar` / `data-aria-ar` / `data-title-ar` (+ `-en`) -> attribut dans la
+  langue (18 autres langues : dictionnaires, sinon compté « resté en anglais ») ; `data-…-fr` garde le français pour assets/page.js (qui traduit aussi
+  `data-aria-*`) ; alt / aria-label / title égal au nom français de la fiche (span fr du <h1>) -> nom de la page dans sa langue (`nom_de()` : <h1>
+  filtré, ou span `data-nl` de la langue, sinon anglais). 4 textes ajoutés par `tools/ajouter_ui.py` (« Fermer », les 2 cartes, « photo »).
+- Test `§ 73` de tools/test_site.mjs (toutes les pages construites) : page non arabe sans lettre arabe dans les textes cachés (ourdou non lu ; nom arabe
+  d'un titre / d'une description permis s'il est écrit dans le texte visible : résumés Wikipédia, comme le contrôle commun), page arabe sans phrase
+  française, aucun texte d'interface ni nom de mosquée resté en français sur une page d'une autre langue ; vérifié par sabotage. VERSION 20261129a.

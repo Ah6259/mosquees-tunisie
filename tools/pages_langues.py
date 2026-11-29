@@ -257,6 +257,49 @@ def filtrer_langue(racine, l, trad):
     return manque
 
 
+ATTRIBUTS = (("placeholder", "data-ph-"), ("alt", "data-alt-"), ("aria-label", "data-aria-"), ("title", "data-title-"))
+
+
+def traduire_attributs(racine, l, trad, nom_fr="", nom_l=""):
+    """Textes CACHÉS dans la langue de la page (règle commune § 73, 29/11/2026) : un élément qui porte data-ph-ar / data-alt-ar /
+    data-aria-ar / data-title-ar (+ -en) reçoit placeholder / alt / aria-label / title en arabe ou en anglais ; les 18 autres langues
+    prennent la traduction du texte français (dictionnaires). Le NOM de la mosquée de la fiche (alt des photos, aria-label de la petite
+    carte) = le nom du <h1> de la page de cette langue. Renvoie le nombre de textes sans traduction."""
+    manque = 0
+    for e in racine.tous():
+        for nom, pre in ATTRIBUTS:
+            ar = e.get(pre + "ar")
+            if ar is None:
+                if nom_fr and nom_l and nom in ("alt", "aria-label", "title") and cle(e.get(nom) or "") == nom_fr:
+                    e.poser(nom, nom_l)
+                continue
+            fr = e.get(pre + "fr") or e.get(nom) or ""
+            en = e.get(pre + "en") or fr
+            if l == "ar":
+                v = ar
+            elif l == "en":
+                v = en
+            else:
+                v = trad.get(cle(fr))
+                if not v:
+                    manque += 1
+                    v = en
+            e.poser(nom, v)
+            e.poser(pre + "fr", fr)              # le français reste la clé des traductions faites dans le navigateur (assets/page.js)
+    return manque
+
+
+def nom_de(h1, l):
+    """Nom de la mosquée dans la langue l : le <h1> de la page (grandes mosquées : déjà filtré) ou, pour les autres fiches dont le <h1>
+    donne un nom par langue (span data-nl), celui de la langue, sinon l'anglais, sinon le français."""
+    if h1 is None:
+        return ""
+    noms = {e.get("data-nl"): texte_propre(e) for e in h1.tous() if e.get("data-nl")}
+    if noms:
+        return noms.get(l) or noms.get("en") or noms.get("fr") or ""
+    return texte_propre(h1)
+
+
 def premier(racine, test):
     for e in racine.tous():
         if test(e):
@@ -273,6 +316,9 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     """Page « chemin » (dossier depuis la racine) dans la langue l, tirée de la page française. Renvoie (html, textes sans traduction)."""
     prof = chemin.count("/")                       # « mosquee/kairouan/ » → 2 ; la version de langue est un dossier plus bas
     racine = lire_arbre(page_fr)
+    h1_fr = premier(racine, lambda e: e.balise == "h1")
+    span_fr = premier(h1_fr, lambda e: e.get("data-l") == "fr" or e.get("data-nl") == "fr") if h1_fr is not None else None
+    nom_fr = texte_propre(span_fr or h1_fr) if h1_fr is not None else ""
     manque = filtrer_langue(racine, l, trad)
     h = premier(racine, lambda e: e.balise == "html")
     h.poser("lang", l); h.poser("dir", "rtl" if l in DROITE else "ltr")
@@ -309,9 +355,11 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
                 e.poser("src", src.replace("assets/langues.js", f"assets/l/{l}.js"))
             garder.append(e)
         parent.enfants = garder
+    # textes cachés (placeholder, alt, aria-label, title) dans la langue de la page (§ 73)
+    h1 = premier(racine, lambda e: e.balise == "h1")
+    manque += traduire_attributs(racine, l, trad, nom_fr, nom_de(h1, l))
     # titre, description, aperçu de partage
     tete = premier(racine, lambda e: e.balise == "head")
-    h1 = premier(racine, lambda e: e.balise == "h1")
     intro = premier(racine, lambda e: e.balise == "p" and "intro" in (e.get("class") or "").split())
     titre, desc, og = (tuple(meta or ()) + (None, None, None))[:3]
     titre = titre_seo(titre or (texte_propre(h1) + " | " + SITE[l]))
