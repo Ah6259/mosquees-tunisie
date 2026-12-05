@@ -632,3 +632,14 @@ details.hi-histoire[open] summary::after{content:"−"}
 .mq-chiffres-table thead th{font-size:13px}
 .mq-chiffres-table thead th:last-child{text-align:end}
 .mq-chiffres-table tbody th{font-weight:400}
+
+/* DESIGN.1 (§ 77, 05/12/2026, même règle que voiture.clicvia.com) :
+   liens du pied de page à 44 px à toucher (ils faisaient 21 px) ; une rangée qui défile (menu) s'estompe du côté où il reste à voir. */
+footer nav{gap:0 16px}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+.deborde-fin{-webkit-mask-image:linear-gradient(to right,#000 78%,transparent);mask-image:linear-gradient(to right,#000 78%,transparent)}
+[dir="rtl"] .deborde-fin{-webkit-mask-image:linear-gradient(to left,#000 78%,transparent);mask-image:linear-gradient(to left,#000 78%,transparent)}
+/* DESIGN.1 : une photo du diaporama qui n est pas affichée est aussi cachée au clavier et au toucher (plus de liens posés l un sur l autre) */
+.diapo-vue{visibility:hidden;transition:opacity .8s ease,visibility 0s linear .8s}
+.diapo-vue.actif{visibility:visible;transition:opacity .8s ease,visibility 0s}
+@media (prefers-reduced-motion:reduce){.diapo-vue,.diapo-vue.actif{transition:none}}

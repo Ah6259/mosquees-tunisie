@@ -227,3 +227,9 @@
 - Test `§ 73` de tools/test_site.mjs (toutes les pages construites) : page non arabe sans lettre arabe dans les textes cachés (ourdou non lu ; nom arabe
   d'un titre / d'une description permis s'il est écrit dans le texte visible : résumés Wikipédia, comme le contrôle commun), page arabe sans phrase
   française, aucun texte d'interface ni nom de mosquée resté en français sur une page d'une autre langue ; vérifié par sabotage. VERSION 20261129a.
+
+## 05/12/2026 — DESIGN.1 (§ 77, même amélioration que voiture.clicvia.com)
+- Contrôle commun `audit_accueils.mjs` : avant, liens du pied à 21 px (D6), menu du haut qui défile sans signe (D5) et 120 « A / A » qui se chevauchent (D7 = les
+  15 photos empilées du diaporama du bandeau : invisibles mais encore atteignables au clavier) ; après : 0 défaut (FR et ar/, 390 et 1280 px).
+  Bloc « DESIGN.1 » à la fin d'assets/style.css (`footer nav a{min-height:44px}`, `.deborde-fin` estompé au bout, aussi en arabe / ourdou ; `.diapo-vue{visibility:hidden}`
+  sauf `.actif`, le fondu est gardé) et avant le bloc vidéo d'assets/page.js (classe `deborde-fin` sur `.menu .wrap`). Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). VERSION 20261205a.
