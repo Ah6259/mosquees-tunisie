@@ -233,3 +233,16 @@
   15 photos empilées du diaporama du bandeau : invisibles mais encore atteignables au clavier) ; après : 0 défaut (FR et ar/, 390 et 1280 px).
   Bloc « DESIGN.1 » à la fin d'assets/style.css (`footer nav a{min-height:44px}`, `.deborde-fin` estompé au bout, aussi en arabe / ourdou ; `.diapo-vue{visibility:hidden}`
   sauf `.actif`, le fondu est gardé) et avant le bloc vidéo d'assets/page.js (classe `deborde-fin` sur `.menu .wrap`). Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). VERSION 20261205a.
+
+## 10/12/2026 — LANGUES.LIENS (liens de langue lisibles sans script, cause vue sur Documents : Bing montrait la page d'une autre langue)
+- Cause : le seul menu de langue était fabriqué par `assets/page.js` ; sans script, aucune page n'avait de lien `<a>` vers ses autres
+  versions (Bing ne prend hreflang du `<head>` que comme indice faible) ; pas de `content-language` ; plan du site sans `xhtml:link` ;
+  titres coupés par « … » ou > 60 caractères (suffixe « | nom du site »), quelques descriptions > 155.
+- Réparation (générateur, même solution que Points d'eau) : `tools/pages_langues.py` — `menu_langues()` (menu replié `nav.langues-pied`
+  avant le pied de page, un lien `<a href hreflang rel="alternate" lang>` par autre version listée dans le `<head>` : seulement les
+  langues de `INDEX` ; aucun menu sur une version non proposée à Google), `content-language` de chaque version, `titre_seo()` (≤ 60,
+  ≤ 70 ar/ur, nom du site retiré d'abord, jamais « … ») et `desc_seo()` (≤ 155), `plan_alternes()` ; `tools/construire.py` (`document()`,
+  accueil, `sitemap()` avec `xmlns:xhtml`), `tools/page_video.py` (retire hreflang et menu de la page modèle), titre et description de
+  l'accueil raccourcis dans `index.html`, CSS `.langues-pied` (44 px). Version 20261210a.
+- Test qui bloque : bloc « LANGUES.LIENS » de `tools/test_site.mjs` (toutes les pages proposées à Google + le plan), vérifié par sabotage.
+  Contrôle en ligne : `python "outils visibilite/liens_langues.py" mosquees --pages 4` (dépôt projets-ahmed) -> « LIENS LANGUES : OK ».

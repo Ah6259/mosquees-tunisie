@@ -27,38 +27,10 @@ import lastmod  # noqa: E402  (dates honnêtes du plan du site, outil commun, 25
 import gouvernorats  # noqa: E402  (gouvernorat de chaque lieu d'après sa position, 28/11/2026)
 
 PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"   # 1 pixel transparent (diaporama, 19/11/2026)
-VERSION = "20261205a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261210a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
-def titre_seo(t, maxi=70):
-    """SEO (08/11/2026, plan d'Ahmed pour tous les sites) : Google coupe les titres vers 60-70 caractères : le suffixe « | nom du site »
-    saute si le titre dépasse, puis coupe à un séparateur (« : », « — », « (»), sinon au dernier mot entier avec « … »."""
-    if len(t) <= maxi:
-        return t
-    base, _, suffixe = t.rpartition(" | ")          # « Nom de la page | nom du site dans la langue » : le suffixe dit la langue, on le garde
-    if not suffixe or len(suffixe) > 40:
-        base, suffixe = t, ""
-    place = maxi - (len(suffixe) + 3 if suffixe else 0)
-    if len(base) > place:
-        coupe = None
-        for sep in (" : ", ": ", " — ", " (", " – "):
-            i = base.rfind(sep, 0, place)
-            if i >= 25:
-                coupe = base[:i].rstrip(" ,;:—-")
-                break
-        base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
-    return base + (" | " + suffixe if suffixe else "")
-
-
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : fin de la dernière phrase entière si possible, sinon dernier mot entier + « … »."""
-    if len(d) <= maxi:
-        return d
-    coupe = d[:maxi]
-    i = max(coupe.rfind(". "), coupe.rfind("۔ "), coupe.rfind("。"))
-    if i >= 60:
-        return coupe[:i + 1]
-    return coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "…"
+titre_seo, desc_seo = PL.titre_seo, PL.desc_seo     # LANGUES.LIENS (10/12/2026) : titre <= 60 (70 ar/ur), description <= 155, sans « … »
 BASE = "https://mosquees.clicvia.com/"
 LANGUES = ["fr", "ar", "en", "tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"]
 NOUVELLES = ["tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"]      # toutes sauf fr, ar, en (écrits dans les pages)
@@ -206,6 +178,16 @@ def est_arabe(s):
 
 
 # ---------- en-tête commun ----------
+def desc_complete(description, titre):
+    """LANGUES.LIENS (10/12/2026) : description de 40 à 155 caractères ; trop courte (texte Wikidata « bâtiment en Afrique ») : + le titre."""
+    d = desc_seo(description)
+    if len(d) < 50:
+        d = desc_seo(d.rstrip(" .") + " · " + titre_seo(titre))
+    if len(d) < 40:
+        d = desc_seo(d + " · " + PL.SITE["fr"])
+    return d
+
+
 def document(chemin, titre, description, corps, tete=(), bas=(), image=None, jsonld=None, index=True, og_titre=None):
     profondeur = chemin.count("/")
     r = "../" * profondeur
@@ -219,13 +201,14 @@ def document(chemin, titre, description, corps, tete=(), bas=(), image=None, jso
 <html lang="fr" dir="ltr" translate="no" data-racine="{r}" data-chemin="{dossier}" data-fixe>
 <head>
 <meta charset="utf-8">
+<meta http-equiv="content-language" content="fr">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{CSP}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="{robots}">
 <title>{att(titre_seo(titre))}</title>
-<meta name="description" content="{att(desc_seo(description))}">
+<meta name="description" content="{att(desc_complete(description, titre))}">
 <link rel="canonical" href="{url}">
 {alt}<link rel="icon" href="{r}assets/logo.svg" type="image/svg+xml">
 <link rel="manifest" href="{r}manifest.webmanifest">
@@ -249,7 +232,7 @@ def document(chemin, titre, description, corps, tete=(), bas=(), image=None, jso
 <body>
 <header class="entete" id="entete"></header>
 {corps.strip()}
-<footer id="pied"></footer>
+{PL.menu_langues(BASE, dossier, "fr", INDEX.get(dossier, LANGUES))}<footer id="pied"></footer>
 {"".join(f'<script src="{r}{s}?v={VERSION}"></script>' + chr(10) for s in bas)}<script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -1094,8 +1077,10 @@ def plan_reduit(adresses):
 
 def sitemap(chemins):
     maj = f"{VERSION[:4]}-{VERSION[4:6]}-{VERSION[6:8]}"   # date de la dernière modification (tirée de VERSION) : aide Google à repasser
-    lignes = "".join(f"  <url><loc>{BASE}{c}</loc><lastmod>{maj}</lastmod></url>\n" for c in chemins)
-    ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + lignes + "</urlset>\n")
+    # LANGUES.LIENS (10/12/2026) : chaque adresse cite toutes ses versions (xhtml:link), exactement celles des <link rel="alternate"> de son <head>
+    page_de = lambda c: c[len(c.split("/")[0]) + 1:] if c.split("/")[0] in LANGUES[1:] else c
+    lignes = "".join(f"  <url><loc>{BASE}{c}</loc><lastmod>{maj}</lastmod>{PL.plan_alternes(BASE, page_de(c), INDEX.get(page_de(c), LANGUES))}</url>\n" for c in chemins)
+    ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + lignes + "</urlset>\n")
 
 
 def main():
@@ -1161,6 +1146,13 @@ def main():
         # même en-tête de langue que les autres pages (langue fixée par l'adresse, liens hreflang vers ar/, en/, tr/…)
         t2 = re.sub(r'<html lang="fr" dir="ltr" translate="no"[^>]*>', '<html lang="fr" dir="ltr" translate="no" data-racine="" data-chemin="" data-fixe>', t2, count=1)
         t2 = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n)+', lambda m: PL.liens_hreflang(BASE, "", LANGUES), t2, count=1)
+        # LANGUES.LIENS (10/12/2026) : langue déclarée (content-language) et menu des 20 autres versions lisible sans script, comme les autres pages
+        if 'http-equiv="content-language"' not in t2:
+            t2 = t2.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta http-equiv="content-language" content="fr">\n', 1)
+        t2 = PL.MENU.sub("", t2)
+        if '<footer id="pied">' not in t2:
+            raise SystemExit('index.html : <footer id="pied"> introuvable (menu des langues)')
+        t2 = t2.replace('<footer id="pied">', PL.menu_langues(BASE, "", "fr", LANGUES) + '<footer id="pied">', 1)
         t2 = re.sub(r"<!-- grandes:debut -->.*?<!-- grandes:fin -->", lambda m: "<!-- grandes:debut -->" + grille_accueil(photos) + "<!-- grandes:fin -->", t2, flags=re.S)
         if "<!-- chiffres:debut -->" not in t2:
             raise SystemExit("index.html : repères <!-- chiffres:debut --> / <!-- chiffres:fin --> introuvables (sous la carte)")

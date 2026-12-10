@@ -32,6 +32,9 @@ def pages_video(root, cfg=None):
               f'<meta property="og:video:height" content="1920">\n<meta name="twitter:card" content="summary_large_image">\n')
         h = re.sub(r'<script type="application/ld\+json">[\s\S]*?</script>\s*', "", modele)
         h = re.sub(r'<link rel="canonical"[^>]*>\s*', "", h)
+        # LANGUES.LIENS (10/12/2026) : la page vidéo est UNE adresse (?lang=) : ni liens hreflang ni menu des versions de la page modèle
+        h = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>\s*', "", h)
+        h = re.sub(r"<!--langues-->[\s\S]*?<!--/langues-->\s*", "", h)
         h = re.sub(r'<meta (property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\s*', "", h)
         h = re.sub(r"<title>[\s\S]*?</title>", lambda m: f"<title>{_esc(titre)} | {_esc(nom)}</title>", h, count=1)
         h = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + _esc(desc) + m.group(2), h, count=1)
