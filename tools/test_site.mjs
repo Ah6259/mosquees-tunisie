@@ -584,7 +584,7 @@ check("aucun secret ni clé dans les fichiers publiés", !/AIza|ghp_|github_pat_
   const pTR = await w.MOSQUEES_MONDE.lirePays(41.01, 28.98);
   check(`monde : pays du centre par is_in (${pDZ}), gardé en mémoire (pas de 2e demande : ${nAp} → ${ap.length}) ; Overpass en panne → Nominatim reverse (${pTR})`,
     pDZ === "DZ" && pDZ2 === "DZ" && ap.length === nAp && /is_in\(36\.7500,3\.1000\)/.test(ap[0]) && pTR === "TR"
-    && ap2.filter(u => /nominatim\.openstreetmap\.org\/reverse\?format=json&lat=41\.0100&lon=28\.9800&zoom=3/.test(u)).length === 1 && ap2.length === 6);
+    && ap2.filter(u => /nominatim\.openstreetmap\.org\/reverse\?format=json&lat=41\.0100&lon=28\.9800&zoom=3/.test(u)).length === 1 && ap2.length === M.OVERPASS.length + 1);   // chaque serveur Overpass essayé une fois, puis Nominatim
   const n1 = M.ajouterZone(els, ""), n2 = M.ajouterZone(els, "DZ");
   const k = MO.find(l => l.i === "osm-n101"), s = MO.find(l => l.i === "osm-w202"), f = MO.find(l => l.i === "osm-n404");
   check(`monde : 3 lieux ajoutés (${n1}), puis 0 (pas de doublon : ${n2}) ; église écartée ; mosquée tunisienne déjà connue jamais ajoutée en double`,

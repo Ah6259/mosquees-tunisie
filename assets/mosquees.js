@@ -224,8 +224,8 @@
   // les 2 premières en même temps (la plus rapide gagne), puis les autres une par une ; 25 s au plus chacune.
   // Couleur par pays : le pays du centre de la zone (is_in, sinon Nominatim) ; un lieu qui porte addr:country garde son pays.
   const OVERPASS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter",
-    "https://overpass.openstreetmap.fr/api/interpreter"];
+    "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
+  // 16/12/2026 : overpass.openstreetmap.fr retiré (403 sans en-tête CORS : jamais lisible depuis un navigateur, erreur vue par cliquer_tout)
   const NOMINATIM = "https://nominatim.openstreetmap.org/search";
   const TUNISIE = { s: 30.1, n: 37.6, o: 7.4, e: 11.7 };
   const ZOOM_MONDE = 9, zonesLues = [], autoursLus = new Set();

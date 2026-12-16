@@ -115,6 +115,8 @@
 
   function chercher(q, tout) {
     q = (q || "").trim();
+    // 16/12/2026 (cliquer_tout : « Chercher » sans effet, champ vide) : le bouton dit quoi faire (« Tapez au moins 3 lettres. », déjà traduit)
+    if (!q && tout) { filtrer(""); ++compteur; clearTimeout(attente); sortie.hidden = false; document.getElementById("mq-tunisie-res").innerHTML = `<p class="aide">${esc(txt("court"))}</p>`; const b = document.getElementById("mq-monde-res"); if (b) b.innerHTML = ""; champ.focus(); return; }
     if (!q) { filtrer(""); sortie.hidden = true; return; }
     const n = filtrer(q);
     sortie.hidden = false;
