@@ -250,6 +250,7 @@ window.TRADUCTIONS.vi = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Gửi không thành công — hãy kiểm tra kết nối và thử lại sau.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Gửi không thành công — hãy kiểm tra kết nối và thử lại.",
 "Écouter la récitation de cheikh Ali El Barrak": "Nghe giọng đọc của sheikh Ali El Barrak",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Hãy nhập tên một thành phố, rồi chạm Tìm.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Hãy nhập địa chỉ email (bắt buộc) để chúng tôi có thể trả lời bạn.",
 "Écrivez votre message avant d'envoyer.": "Hãy viết tin nhắn trước khi gửi.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Ngôi sao vàng: thánh đường lớn (to hơn cho Mecca, Medina và al-Aqsa). Ngoài Tunisia, màu của một điểm cho biết quốc gia của nó.",

@@ -250,6 +250,7 @@ window.TRADUCTIONS.de = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Senden fehlgeschlagen — prüfen Sie Ihre Verbindung und versuchen Sie es später erneut.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Senden fehlgeschlagen — prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
 "Écouter la récitation de cheikh Ali El Barrak": "Rezitation von Scheich Ali El Barrak hören",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Geben Sie einen Ortsnamen ein und tippen Sie dann auf Suchen.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Bitte geben Sie Ihre E-Mail-Adresse ein (Pflichtfeld), damit wir Ihnen antworten können.",
 "Écrivez votre message avant d'envoyer.": "Schreiben Sie Ihre Nachricht vor dem Senden.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Gelber Stern: große Moschee (größer für Mekka, Medina und al-Aqsa). Außerhalb Tunesiens zeigt die Farbe eines Punktes sein Land.",

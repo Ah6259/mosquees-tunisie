@@ -250,6 +250,7 @@ window.TRADUCTIONS.ru = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Не удалось отправить — проверьте соединение и повторите попытку позже.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Не удалось отправить — проверьте соединение и повторите попытку.",
 "Écouter la récitation de cheikh Ali El Barrak": "Слушать чтение шейха Али аль-Баррака",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Введите название города, затем нажмите «Искать».",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Укажите ваш адрес e-mail (обязательно), чтобы мы могли ответить.",
 "Écrivez votre message avant d'envoyer.": "Напишите сообщение перед отправкой.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Жёлтая звезда: большая мечеть (крупнее для Мекки, Медины и аль-Аксы). За пределами Туниса цвет точки обозначает страну.",

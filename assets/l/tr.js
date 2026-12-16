@@ -250,6 +250,7 @@ window.TRADUCTIONS.tr = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Gönderilemedi — bağlantınızı kontrol edip daha sonra tekrar deneyin.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Gönderilemedi — bağlantınızı kontrol edip tekrar deneyin.",
 "Écouter la récitation de cheikh Ali El Barrak": "Şeyh Ali el-Berrak'ın tilavetini dinle",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Bir şehir adı yazın, sonra Ara'ya dokunun.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Size cevap verebilmemiz için e-posta adresinizi yazın (zorunlu).",
 "Écrivez votre message avant d'envoyer.": "Göndermeden önce mesajınızı yazın.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Sarı yıldız: büyük cami (Mekke, Medine ve Mescid-i Aksa için daha büyük). Tunus dışında bir noktanın rengi ülkesini gösterir.",

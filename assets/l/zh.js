@@ -250,6 +250,7 @@ window.TRADUCTIONS.zh = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "发送失败 — 请检查网络连接，稍后再试。",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "发送失败 — 请检查网络连接后重试。",
 "Écouter la récitation de cheikh Ali El Barrak": "收听谢赫阿里·巴拉克的诵读",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "请输入城市名称，然后点击“搜索”。",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "请填写您的电子邮箱（必填），以便我们回复您。",
 "Écrivez votre message avant d'envoyer.": "请先填写留言再发送。",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "黄色星星：大清真寺（麦加、麦地那和阿克萨清真寺的星星更大）。在突尼斯以外，圆点的颜色表示所在国家。",

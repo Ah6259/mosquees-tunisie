@@ -250,6 +250,7 @@ window.TRADUCTIONS.it = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Invio non riuscito — controllate la connessione e riprovate più tardi.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Invio non riuscito — controllate la connessione e riprovate.",
 "Écouter la récitation de cheikh Ali El Barrak": "Ascolta la recitazione dello sceicco Ali El Barrak",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Scrivi il nome di una città, poi tocca Cerca.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Scrivete il vostro indirizzo e-mail (obbligatorio) per potervi rispondere.",
 "Écrivez votre message avant d'envoyer.": "Scrivete il vostro messaggio prima di inviare.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Stella gialla: grande moschea (più grande per La Mecca, Medina e al-Aqsa). Fuori dalla Tunisia, il colore di un punto indica il suo paese.",

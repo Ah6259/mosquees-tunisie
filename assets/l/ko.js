@@ -250,6 +250,7 @@ window.TRADUCTIONS.ko = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "전송 실패 — 연결을 확인하고 나중에 다시 시도해 주세요.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "전송 실패 — 연결을 확인하고 다시 시도해 주세요.",
 "Écouter la récitation de cheikh Ali El Barrak": "셰이크 알리 엘 바라크의 낭송 듣기",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "도시 이름을 입력한 다음 검색을 누르세요.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "답변을 드릴 수 있도록 이메일 주소를 입력하세요 (필수).",
 "Écrivez votre message avant d'envoyer.": "보내기 전에 메시지를 입력해 주세요.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "노란 별: 큰 모스크 (메카, 메디나, 알아크사는 더 큰 별). 튀니지 밖에서는 점의 색이 나라를 나타냅니다.",

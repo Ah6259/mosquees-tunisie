@@ -380,8 +380,10 @@
   let villeEnCours = false;
   async function chercherVille(q) {
     q = String(q || "").trim().slice(0, 60);
-    if (!q || villeEnCours) return;
     const info = $("mq-info");
+    if (villeEnCours || !info) return;
+    // 16/12/2026 (cliquer_tout sur Points d'eau : « Chercher » sans effet, champ vide) : on le dit au visiteur et on l'aide à écrire
+    if (!q) { info.textContent = L2("Écrivez le nom d'une ville, puis touchez Chercher.", "اكتب اسم مدينة، ثم المس ابحث.", "Type a town name, then tap Search."); if ($("mq-q")) $("mq-q").focus(); return; }
     villeEnCours = true;
     info.textContent = L2("Recherche de la ville dans le monde…", "جارٍ البحث عن المدينة في العالم…", "Looking for the town in the world…");
     try {

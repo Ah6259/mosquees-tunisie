@@ -250,6 +250,7 @@ window.TRADUCTIONS.th = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "ส่งไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อแล้วลองใหม่ภายหลัง",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "ส่งไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อแล้วลองใหม่",
 "Écouter la récitation de cheikh Ali El Barrak": "ฟังการอ่านของเชคอาลี เอล บาร์รัก",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "พิมพ์ชื่อเมือง แล้วแตะค้นหา",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "กรุณาใส่อีเมลของคุณ (จำเป็น) เพื่อให้เราตอบกลับได้",
 "Écrivez votre message avant d'envoyer.": "โปรดเขียนข้อความก่อนส่ง",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "ดาวสีเหลือง: มัสยิดสำคัญ (ใหญ่กว่าสำหรับมักกะฮ์ มะดีนะฮ์ และอัลอักศอ) นอกตูนิเซีย สีของจุดบอกประเทศ",

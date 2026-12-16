@@ -250,6 +250,7 @@ window.TRADUCTIONS.ro = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Trimiterea a eșuat — verificați conexiunea și încercați din nou mai târziu.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Trimiterea a eșuat — verificați conexiunea și încercați din nou.",
 "Écouter la récitation de cheikh Ali El Barrak": "Ascultați recitarea șeicului Ali El Barrak",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Scrieți numele unui oraș, apoi atingeți Caută.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Scrieți adresa de e-mail (obligatorie) ca să vă putem răspunde.",
 "Écrivez votre message avant d'envoyer.": "Scrieți mesajul înainte de a trimite.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Stea galbenă: moschee mare (mai mare pentru Mecca, Medina și al-Aqsa). În afara Tunisiei, culoarea unui punct arată țara sa.",

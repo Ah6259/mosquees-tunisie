@@ -250,6 +250,7 @@ window.TRADUCTIONS.nl = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Versturen mislukt — controleer uw verbinding en probeer het later opnieuw.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Versturen mislukt — controleer uw verbinding en probeer het opnieuw.",
 "Écouter la récitation de cheikh Ali El Barrak": "Naar de recitatie van sjeik Ali El Barrak luisteren",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Typ de naam van een stad en tik dan op Zoeken.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Vul uw e-mailadres in (verplicht) zodat we u kunnen antwoorden.",
 "Écrivez votre message avant d'envoyer.": "Schrijf uw bericht voordat u verstuurt.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Gele ster: grote moskee (groter voor Mekka, Medina en al-Aqsa). Buiten Tunesië geeft de kleur van een punt het land aan.",

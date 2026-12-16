@@ -250,6 +250,7 @@ window.TRADUCTIONS.es = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Error al enviar: compruebe su conexión e inténtelo más tarde.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Error al enviar: compruebe su conexión e inténtelo de nuevo.",
 "Écouter la récitation de cheikh Ali El Barrak": "Escuchar la recitación del jeque Ali El Barrak",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Escriba el nombre de una ciudad y luego toque Buscar.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Escriba su correo electrónico (obligatorio) para que podamos responderle.",
 "Écrivez votre message avant d'envoyer.": "Escriba su mensaje antes de enviar.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Estrella amarilla: gran mezquita (más grande para La Meca, Medina y al-Aqsa). Fuera de Túnez, el color de un punto indica su país.",

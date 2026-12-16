@@ -27,7 +27,7 @@ import lastmod  # noqa: E402  (dates honnêtes du plan du site, outil commun, 25
 import gouvernorats  # noqa: E402  (gouvernorat de chaque lieu d'après sa position, 28/11/2026)
 
 PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"   # 1 pixel transparent (diaporama, 19/11/2026)
-VERSION = "20261215a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261216a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 titre_seo, desc_seo = PL.titre_seo, PL.desc_seo     # LANGUES.LIENS (10/12/2026) : titre <= 60 (70 ar/ur), description <= 155, sans « … »

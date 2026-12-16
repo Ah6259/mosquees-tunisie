@@ -250,6 +250,7 @@ window.TRADUCTIONS.ur = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "بھیجنا ناکام — اپنا کنکشن چیک کریں اور بعد میں دوبارہ کوشش کریں۔",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "بھیجنا ناکام — اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
 "Écouter la récitation de cheikh Ali El Barrak": "شیخ علی البراق کی تلاوت سنیں",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "کسی شہر کا نام لکھیں، پھر تلاش کریں کو چھوئیں۔",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "اپنا ای میل پتہ لکھیں (لازمی) تاکہ ہم آپ کو جواب دے سکیں۔",
 "Écrivez votre message avant d'envoyer.": "بھیجنے سے پہلے اپنا پیغام لکھیں۔",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "پیلا ستارہ: بڑی مسجد (مکہ، مدینہ اور مسجد اقصیٰ کے لیے بڑا)۔ تیونس سے باہر کسی نقطے کا رنگ اس کا ملک بتاتا ہے۔",

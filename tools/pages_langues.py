@@ -453,4 +453,8 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     # mêmes liens hreflang que la page française (déjà au bon format) : rien à changer ; version sans contenu propre : pas de lien
     if not indexer:
         sortie = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", sortie)
+    # § 73.7 (16/12/2026, robot liens-sites) : lien vers Points d'eau = même langue que la page (eau.clicvia.com a les mêmes 21 langues)
+    if l != "fr":
+        sortie = re.sub(r'href="https://eau\.clicvia\.com/(?!(?:' + "|".join(x for x in LANGUES if x != "fr") + r')/)([^"]*)"',
+                        lambda m: f'href="https://eau.clicvia.com/{l}/{m.group(1)}"', sortie)
     return sortie, manque

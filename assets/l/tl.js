@@ -250,6 +250,7 @@ window.TRADUCTIONS.tl = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Hindi naipadala — suriin ang inyong koneksyon at subukang muli mamaya.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Hindi naipadala — suriin ang inyong koneksyon at subukang muli.",
 "Écouter la récitation de cheikh Ali El Barrak": "Pakinggan ang pagbigkas ni Sheikh Ali El Barrak",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Isulat ang pangalan ng isang bayan, saka pindutin ang Hanapin.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Isulat ang iyong email (kailangan) para makasagot kami sa iyo.",
 "Écrivez votre message avant d'envoyer.": "Isulat muna ang inyong mensahe bago ipadala.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Dilaw na bituin: malaking moske (mas malaki para sa Mecca, Medina at al-Aqsa). Sa labas ng Tunisia, ang kulay ng tuldok ay tumutukoy sa bansa nito.",

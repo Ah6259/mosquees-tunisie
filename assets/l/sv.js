@@ -250,6 +250,7 @@ window.TRADUCTIONS.sv = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Det gick inte att skicka — kontrollera din anslutning och försök igen senare.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Det gick inte att skicka — kontrollera din anslutning och försök igen.",
 "Écouter la récitation de cheikh Ali El Barrak": "Lyssna på schejk Ali El Barraks recitation",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Skriv namnet på en stad och tryck sedan på Sök.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Skriv din e-postadress (obligatorisk) så att vi kan svara dig.",
 "Écrivez votre message avant d'envoyer.": "Skriv ditt meddelande innan du skickar.",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "Gul stjärna: stor moské (större för Mecka, Medina och al-Aqsa). Utanför Tunisien visar en punkts färg dess land.",

@@ -250,6 +250,7 @@ window.TRADUCTIONS.ja = {
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "送信に失敗しました — 接続を確認し、あとでもう一度お試しください。",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "送信に失敗しました — 接続を確認して、もう一度お試しください。",
 "Écouter la récitation de cheikh Ali El Barrak": "シャイフ・アリー・エル・バッラークの朗誦を聴く",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "町の名前を入力してから「検索」をタップしてください。",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "返信のため、メールアドレスを入力してください（必須）。",
 "Écrivez votre message avant d'envoyer.": "送信する前にメッセージを入力してください。",
 "Étoile jaune : grande mosquée (plus grande pour La Mecque, Médine et al-Aqsa). Hors de Tunisie, la couleur d'un point indique son pays.": "黄色い星：大モスク（マッカ、マディーナ、アクサーは大きな星）。チュニジア以外では、点の色はその国を表します。",
