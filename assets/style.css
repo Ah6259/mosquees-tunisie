@@ -666,3 +666,6 @@ footer .ds-signature{display:inline-flex;min-height:44px;margin-bottom:4px}
 .entete:empty{min-height:112px}
 @media (min-width:760px){.entete:empty{min-height:112px}}
 html:not([lang="ar"]):not([lang="ur"]) .langues-pied [lang="ar"],html:not([lang="ar"]):not([lang="ur"]) .langues-pied [lang="ur"]{font-family:system-ui,sans-serif}
+/* clicvia-ds (§ 91, 17/12/2026) : versets et textes arabes choisis en Amiri même quand ils portent lang="ar"
+   (la règle commune .ds [lang="ar"] du module donne sinon la police arabe ordinaire) */
+.ds .mq-verset-ar,.ds .entree-ar,.ds .cs-arabe{font-family:Amiri,var(--ds-police-ar)}

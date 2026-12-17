@@ -256,4 +256,4 @@
   `--vert` (couleur inchangée), pied signé Clicvia (`.ds-signature`, assets/page.js). Versets et noms arabes : Amiri HÉBERGÉE
   (`assets/fonts/amiri-arabic.woff2`, OFL, 400, partie arabe). Place de l'en-tête gardée avant que page.js le remplisse (`.entete:empty`, pas de
   saut). Diaporama de l'accueil : vignettes WebP 480 px (≈ 11 Ko) au lieu des photos de 1 000 px (≈ 90 Ko), `diapo_accueil()`.
-- Test « clicvia-ds (§ 91) » de tools/test_site.mjs (toutes les pages). VERSION 20261217a.
+- Test « clicvia-ds (§ 91) » de tools/test_site.mjs (toutes les pages). VERSION 20261217b (versets en Amiri : `.ds .mq-verset-ar`, car `.ds [lang="ar"]` du module passait devant).
