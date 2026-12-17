@@ -192,7 +192,7 @@ window.TRADUCTIONS.ru = {
 "Touchez un point pour son nom, l'itinéraire et sa page. Les points dorés ont une page d'histoire. Il manque une mosquée ou une salle de prière ?": "Нажмите на точку, чтобы увидеть название, маршрут и страницу. У золотых точек есть страница с историей. Не хватает мечети или молельной комнаты?",
 "Tous nos services": "Все наши сервисы",
 "Toutes les grandes mosquées et mosquées historiques": "Все великие и исторические мечети",
-"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes. Gratuit, en 21 langues, et partout dans le monde.": "Все мечети страны на одной карте и история самых больших из них. Бесплатно, на 21 языке и по всему миру.",
+"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Все мечети страны на одной карте и история самых больших из них.",
 "Toutes les photos viennent de Wikimedia Commons, sous licence libre (CC BY, CC BY-SA, CC0 ou domaine public). Merci à leurs auteurs.": "Все фотографии взяты с Викисклада под свободной лицензией (CC BY, CC BY-SA, CC0 или общественное достояние). Спасибо их авторам.",
 "Très bien": "Очень хорошо",
 "Type": "Тип",

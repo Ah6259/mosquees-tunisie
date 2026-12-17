@@ -192,7 +192,7 @@ window.TRADUCTIONS.th = {
 "Touchez un point pour son nom, l'itinéraire et sa page. Les points dorés ont une page d'histoire. Il manque une mosquée ou une salle de prière ?": "แตะที่จุดเพื่อดูชื่อ เส้นทาง และหน้าของสถานที่ จุดสีทองมีหน้าประวัติ ยังขาดมัสยิดหรือห้องละหมาดอยู่หรือไม่?",
 "Tous nos services": "บริการทั้งหมดของเรา",
 "Toutes les grandes mosquées et mosquées historiques": "มัสยิดใหญ่และมัสยิดประวัติศาสตร์ทั้งหมด",
-"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes. Gratuit, en 21 langues, et partout dans le monde.": "มัสยิดทั้งหมดของประเทศบนแผนที่เดียว และประวัติของมัสยิดที่ใหญ่ที่สุด ฟรี มี 21 ภาษา และใช้ได้ทั่วโลก",
+"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "มัสยิดทั้งหมดของประเทศบนแผนที่เดียว และประวัติของมัสยิดที่ใหญ่ที่สุด",
 "Toutes les photos viennent de Wikimedia Commons, sous licence libre (CC BY, CC BY-SA, CC0 ou domaine public). Merci à leurs auteurs.": "ภาพถ่ายทั้งหมดมาจากวิกิมีเดียคอมมอนส์ ภายใต้สัญญาอนุญาตเสรี (CC BY, CC BY-SA, CC0 หรือสาธารณสมบัติ) ขอขอบคุณเจ้าของผลงาน",
 "Très bien": "ดีมาก",
 "Type": "ประเภท",

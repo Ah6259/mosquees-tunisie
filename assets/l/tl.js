@@ -192,7 +192,7 @@ window.TRADUCTIONS.tl = {
 "Touchez un point pour son nom, l'itinéraire et sa page. Les points dorés ont une page d'histoire. Il manque une mosquée ou une salle de prière ?": "Pindutin ang isang tuldok para sa pangalan, ruta at pahina nito. Ang mga gintong tuldok ay may pahina ng kasaysayan. May kulang bang moske o silid-dasalan?",
 "Tous nos services": "Lahat ng aming serbisyo",
 "Toutes les grandes mosquées et mosquées historiques": "Lahat ng malalaki at makasaysayang moske",
-"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes. Gratuit, en 21 langues, et partout dans le monde.": "Lahat ng moske ng bansa sa iisang mapa, at ang kasaysayan ng pinakamalalaki. Libre, sa 21 wika, at saanman sa mundo.",
+"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Lahat ng moske ng bansa sa iisang mapa, at ang kasaysayan ng pinakamalalaki.",
 "Toutes les photos viennent de Wikimedia Commons, sous licence libre (CC BY, CC BY-SA, CC0 ou domaine public). Merci à leurs auteurs.": "Lahat ng larawan ay galing sa Wikimedia Commons, sa ilalim ng malayang lisensya (CC BY, CC BY-SA, CC0 o pampublikong dominyo). Salamat sa mga may-akda.",
 "Très bien": "Napakahusay",
 "Type": "Uri",

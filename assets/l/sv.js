@@ -192,7 +192,7 @@ window.TRADUCTIONS.sv = {
 "Touchez un point pour son nom, l'itinéraire et sa page. Les points dorés ont une page d'histoire. Il manque une mosquée ou une salle de prière ?": "Tryck på en punkt för att se namn, vägbeskrivning och sida. De guldfärgade punkterna har en historiesida. Saknas en moské eller ett bönerum?",
 "Tous nos services": "Alla våra tjänster",
 "Toutes les grandes mosquées et mosquées historiques": "Alla stora och historiska moskéer",
-"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes. Gratuit, en 21 langues, et partout dans le monde.": "Alla landets moskéer på en karta, och historien om de största. Gratis, på 21 språk och över hela världen.",
+"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Alla landets moskéer på en karta, och historien om de största.",
 "Toutes les photos viennent de Wikimedia Commons, sous licence libre (CC BY, CC BY-SA, CC0 ou domaine public). Merci à leurs auteurs.": "Alla foton kommer från Wikimedia Commons, under fri licens (CC BY, CC BY-SA, CC0 eller allmän egendom). Tack till upphovspersonerna.",
 "Très bien": "Mycket bra",
 "Type": "Typ",

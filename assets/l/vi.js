@@ -192,7 +192,7 @@ window.TRADUCTIONS.vi = {
 "Touchez un point pour son nom, l'itinéraire et sa page. Les points dorés ont une page d'histoire. Il manque une mosquée ou une salle de prière ?": "Chạm vào một chấm để xem tên, đường đi và trang của nó. Các chấm vàng có trang lịch sử. Còn thiếu một thánh đường hay phòng cầu nguyện?",
 "Tous nos services": "Tất cả dịch vụ của chúng tôi",
 "Toutes les grandes mosquées et mosquées historiques": "Tất cả thánh đường lớn và thánh đường lịch sử",
-"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes. Gratuit, en 21 langues, et partout dans le monde.": "Mọi thánh đường của đất nước trên một bản đồ, và lịch sử của những thánh đường lớn nhất. Miễn phí, bằng 21 ngôn ngữ, và ở khắp nơi trên thế giới.",
+"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Mọi thánh đường của đất nước trên một bản đồ, và lịch sử của những thánh đường lớn nhất.",
 "Toutes les photos viennent de Wikimedia Commons, sous licence libre (CC BY, CC BY-SA, CC0 ou domaine public). Merci à leurs auteurs.": "Tất cả ảnh đều lấy từ Wikimedia Commons, theo giấy phép tự do (CC BY, CC BY-SA, CC0 hoặc phạm vi công cộng). Xin cảm ơn các tác giả.",
 "Très bien": "Rất tốt",
 "Type": "Loại",

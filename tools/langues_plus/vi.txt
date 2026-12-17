@@ -38,7 +38,7 @@
 37	Xếp theo thành phố. Chấm xanh lá cho biết có ảnh.
 38	Đại thánh đường Kairouan. Ảnh
 39	Thánh đường ở Tunisia: bản đồ và lịch sử
-40	Mọi thánh đường của đất nước trên một bản đồ, và lịch sử của những thánh đường lớn nhất. Miễn phí, bằng 21 ngôn ngữ, và ở khắp nơi trên thế giới.
+40	Mọi thánh đường của đất nước trên một bản đồ, và lịch sử của những thánh đường lớn nhất.
 41	nơi cầu nguyện trên bản đồ
 42	Tìm một thánh đường hoặc một thành phố
 43	Quanh tôi

@@ -192,7 +192,7 @@ window.TRADUCTIONS.ro = {
 "Touchez un point pour son nom, l'itinéraire et sa page. Les points dorés ont une page d'histoire. Il manque une mosquée ou une salle de prière ?": "Atingeți un punct pentru nume, traseu și pagina lui. Punctele aurii au o pagină de istorie. Lipsește o moschee sau o sală de rugăciune?",
 "Tous nos services": "Toate serviciile noastre",
 "Toutes les grandes mosquées et mosquées historiques": "Toate marile moschei și moscheile istorice",
-"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes. Gratuit, en 21 langues, et partout dans le monde.": "Toate moscheile țării pe o hartă și istoria celor mai mari dintre ele. Gratuit, în 21 de limbi și peste tot în lume.",
+"Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Toate moscheile țării pe o hartă și istoria celor mai mari dintre ele.",
 "Toutes les photos viennent de Wikimedia Commons, sous licence libre (CC BY, CC BY-SA, CC0 ou domaine public). Merci à leurs auteurs.": "Toate fotografiile vin de pe Wikimedia Commons, sub licență liberă (CC BY, CC BY-SA, CC0 sau domeniu public). Mulțumim autorilor lor.",
 "Très bien": "Foarte bine",
 "Type": "Tip",

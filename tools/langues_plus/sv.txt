@@ -38,7 +38,7 @@
 37	Ordnade efter stad. Den gröna punkten visar att det finns ett foto.
 38	Stora moskén i Kairouan. Foto
 39	Tunisiens moskéer: kartan och historien
-40	Alla landets moskéer på en karta, och historien om de största. Gratis, på 21 språk och över hela världen.
+40	Alla landets moskéer på en karta, och historien om de största.
 41	böneplatser på kartan
 42	Sök en moské eller en stad
 43	Nära mig
