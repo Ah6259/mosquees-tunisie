@@ -1079,7 +1079,7 @@ window.TRADUCTIONS.es = Object.assign(window.TRADUCTIONS.es || {}, {
  "Classées par ville. Le point vert signale une photo.": "Ordenadas por ciudad. El punto verde indica que hay foto.",
  "Grande Mosquée de Kairouan. Photo": "Gran Mezquita de Cairuán. Foto",
  "Les mosquées de Tunisie : la carte et l'histoire": "Mezquitas de Túnez: el mapa y la historia",
- "Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Todas las mezquitas del país en un mapa, y la historia de las más grandes.",
+ "Toutes les mosquées du pays sur une carte, et l'histoire des plus grandes.": "Todas las mezquitas del país en un mapa y la historia de las mayores.",
  "lieux de prière sur la carte": "lugares de oración en el mapa",
  "Chercher une mosquée ou une ville": "Buscar una mezquita o una ciudad",
  "Autour de moi": "Cerca de mí",
