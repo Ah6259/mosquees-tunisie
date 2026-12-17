@@ -27,7 +27,7 @@ import lastmod  # noqa: E402  (dates honnêtes du plan du site, outil commun, 25
 import gouvernorats  # noqa: E402  (gouvernorat de chaque lieu d'après sa position, 28/11/2026)
 
 PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"   # 1 pixel transparent (diaporama, 19/11/2026)
-VERSION = "20261216b"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261217a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 titre_seo, desc_seo = PL.titre_seo, PL.desc_seo     # LANGUES.LIENS (10/12/2026) : titre <= 60 (70 ar/ur), description <= 155, sans « … »
@@ -38,8 +38,8 @@ ANCIENNES = ["tr", "id", "ur", "de", "es"]   # celles de assets/langues.js et as
 NOM_LANGUE = {"fr": "Français", "ar": "العربية", "en": "English", "tr": "Türkçe", "id": "Bahasa Indonesia", "ur": "اردو", "de": "Deutsch", "es": "Español",
               "it": "Italiano", "pt": "Português", "nl": "Nederlands", "zh": "中文", "ja": "日本語", "ko": "한국어", "hi": "हिन्दी",
               "ru": "Русский", "vi": "Tiếng Việt", "th": "ไทย", "tl": "Filipino", "sv": "Svenska", "ro": "Română"}
-CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; "
-       "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://commons.wikimedia.org https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cdnjs.cloudflare.com https://prix-eaux-tunisie.goatcounter.com; "
+CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
+       "font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://commons.wikimedia.org https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cdnjs.cloudflare.com https://prix-eaux-tunisie.goatcounter.com; "
        "frame-src https://www.youtube-nocookie.com; connect-src 'self' https://prix-eaux-tunisie.goatcounter.com https://formspree.io https://docs.google.com https://query.wikidata.org "
        "https://maps.mail.ru https://overpass-api.de https://overpass.kumi.systems https://overpass.private.coffee https://overpass.openstreetmap.fr https://nominatim.openstreetmap.org; object-src 'none'; base-uri 'self'; "
        "form-action 'self' https://formspree.io https://docs.google.com")
@@ -198,7 +198,7 @@ def document(chemin, titre, description, corps, tete=(), bas=(), image=None, jso
     ld = "".join('<script type="application/ld+json">\n' + json.dumps(j, ensure_ascii=False) + "\n</script>\n" for j in (jsonld or []))
     alt = PL.liens_hreflang(BASE, dossier, INDEX.get(dossier, LANGUES))     # une adresse par langue : ar/…, en/…, tr/… (12/10/2026)
     return f"""<!doctype html>
-<html lang="fr" dir="ltr" translate="no" data-racine="{r}" data-chemin="{dossier}" data-fixe>
+<html lang="fr" dir="ltr" translate="no" data-racine="{r}" data-chemin="{dossier}" data-fixe class="ds">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="content-language" content="fr">
@@ -224,8 +224,9 @@ def document(chemin, titre, description, corps, tete=(), bas=(), image=None, jso
 {'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' + chr(10) if not image else ''}<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<!-- clicvia-ds (§ 91, 17/12/2026) : design system commun de tous les sites Clicvia, police hébergée dans le site (plus de Google Fonts) -->
+<link rel="preload" href="{r}assets/clicvia-ds/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{r}assets/clicvia-ds/clicvia-ds.css?v={VERSION}">
 <link rel="stylesheet" href="{r}assets/style.css?v={VERSION}">
 {ld}{chr(10).join(f'<script src="{r}assets/{s}?v={VERSION}"></script>' for s in scripts_tete)}
 </head>
@@ -1035,7 +1036,11 @@ def diapo_accueil(photos):
         # 1,7 Mo téléchargés à l'ouverture (35 s sur un téléphone moyen). Seule la 1re a un src ; les autres un data-src que
         # page.js transforme en src juste avant leur tour (la suivante seulement) ; sans JavaScript, seule la 1re est montrée.
         # (image transparente de 1 pixel en attendant : une image sans adresse passe pour « cassée »)
-        source = f'src="{ph["fichier"]}"' if i == 0 else f'src="{PIXEL}" data-src="{ph["fichier"]}"'
+        # 17/12/2026 (clicvia-ds § 91 + § 58, accueil > 300 Ko) : la photo fait au plus 210 px de large dans le bandeau : vignette WebP de
+        # 480 px (≈ 11 Ko) au lieu de la photo de 1 000 px (≈ 90 Ko), quand elle existe
+        vig = re.sub(r"^assets/photos/(.+)\.\w+$", r"assets/photos/vignettes/\1.webp", ph["fichier"])
+        fich = vig if vig != ph["fichier"] and os.path.exists(os.path.join(RACINE, vig)) else ph["fichier"]
+        source = f'src="{fich}"' if i == 0 else f'src="{PIXEL}" data-src="{fich}"'
         vues.append(f'<a class="diapo-vue{actif}" href="mosquee/{g["slug"]}/" tabindex="{0 if i == 0 else -1}"{cache}>'
                     f'<img {source} alt="" width="{ph["w"]}" height="{ph["h"]}"></a>')
         legendes.append(f'<figcaption class="diapo-legende{actif}"{"" if i == 0 else " hidden"}><b>{S(g["nom"], "accueil")}</b> '
@@ -1144,7 +1149,7 @@ def main():
         t = open(acc, encoding="utf-8").read()
         t2 = re.sub(r"\?v=\d{8}[a-z]", "?v=" + VERSION, t)
         # même en-tête de langue que les autres pages (langue fixée par l'adresse, liens hreflang vers ar/, en/, tr/…)
-        t2 = re.sub(r'<html lang="fr" dir="ltr" translate="no"[^>]*>', '<html lang="fr" dir="ltr" translate="no" data-racine="" data-chemin="" data-fixe>', t2, count=1)
+        t2 = re.sub(r'<html lang="fr" dir="ltr" translate="no"[^>]*>', '<html lang="fr" dir="ltr" translate="no" data-racine="" data-chemin="" data-fixe class="ds">', t2, count=1)
         t2 = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n)+', lambda m: PL.liens_hreflang(BASE, "", LANGUES), t2, count=1)
         # LANGUES.LIENS (10/12/2026) : langue déclarée (content-language) et menu des 20 autres versions lisible sans script, comme les autres pages
         if 'http-equiv="content-language"' not in t2:

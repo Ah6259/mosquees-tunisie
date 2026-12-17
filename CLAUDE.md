@@ -246,3 +246,14 @@
   l'accueil raccourcis dans `index.html`, CSS `.langues-pied` (44 px). Version 20261210a.
 - Test qui bloque : bloc « LANGUES.LIENS » de `tools/test_site.mjs` (toutes les pages proposées à Google + le plan), vérifié par sabotage.
   Contrôle en ligne : `python "outils visibilite/liens_langues.py" mosquees --pages 4` (dépôt projets-ahmed) -> « LIENS LANGUES : OK ».
+
+## 17/12/2026 — design system commun clicvia-ds (règle § 91, lot 4, accord d'Ahmed « continue avec les lots 2 à 5 »)
+- Module copié dans `assets/clicvia-ds/` par `python "outils communs/design-system/synchroniser.py" --site mosquees` (projets-ahmed ; jamais modifié
+  ici). `<html class="ds">`, `<link>` du module AVANT style.css (même ?v=), Google Fonts retiré (pages + CSP `font-src 'self'`) : `tools/construire.py`
+  (tête des pages, accueil) et `tools/pages_langues.py` (préchargement de la police de l'écriture : Figtree ; ar/ur Noto Kufi Arabic ; zh, ja, ko,
+  hi, th, ru : police du téléphone, le module n'a pas leurs écritures).
+- style.css : polices = `var(--ds-police)` / `var(--ds-police-ar)` (`--police-page` pour les bulles de la carte), arrondis et ombre = jetons, `--p` =
+  `--vert` (couleur inchangée), pied signé Clicvia (`.ds-signature`, assets/page.js). Versets et noms arabes : Amiri HÉBERGÉE
+  (`assets/fonts/amiri-arabic.woff2`, OFL, 400, partie arabe). Place de l'en-tête gardée avant que page.js le remplisse (`.entete:empty`, pas de
+  saut). Diaporama de l'accueil : vignettes WebP 480 px (≈ 11 Ko) au lieu des photos de 1 000 px (≈ 90 Ko), `diapo_accueil()`.
+- Test « clicvia-ds (§ 91) » de tools/test_site.mjs (toutes les pages). VERSION 20261217a.
