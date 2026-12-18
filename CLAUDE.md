@@ -253,7 +253,7 @@
   (tête des pages, accueil) et `tools/pages_langues.py` (préchargement de la police de l'écriture : Figtree ; ar/ur Noto Kufi Arabic ; zh, ja, ko,
   hi, th, ru : police du téléphone, le module n'a pas leurs écritures).
 - style.css : polices = `var(--ds-police)` / `var(--ds-police-ar)` (`--police-page` pour les bulles de la carte), arrondis et ombre = jetons, `--p` =
-  `--vert` (couleur inchangée), pied signé Clicvia (`.ds-signature`, assets/page.js). Versets et noms arabes : Amiri HÉBERGÉE
-  (`assets/fonts/amiri-arabic.woff2`, OFL, 400, partie arabe). Place de l'en-tête gardée avant que page.js le remplisse (`.entete:empty`, pas de
+  `--vert` (couleur inchangée), pied signé Clicvia (`.ds-signature`, assets/page.js). Versets et noms arabes : Amiri du MODULE commun (18/12/2026, `--ds-police-coran` ; avant : Amiri hébergée
+  `assets/fonts/amiri-arabic.woff2`, même fichier). Place de l'en-tête gardée avant que page.js le remplisse (`.entete:empty`, pas de
   saut). Diaporama de l'accueil : vignettes WebP 480 px (≈ 11 Ko) au lieu des photos de 1 000 px (≈ 90 Ko), `diapo_accueil()`.
 - Test « clicvia-ds (§ 91) » de tools/test_site.mjs (toutes les pages). VERSION 20261217b (versets en Amiri : `.ds .mq-verset-ar`, car `.ds [lang="ar"]` du module passait devant).
