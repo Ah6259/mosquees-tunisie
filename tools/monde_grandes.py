@@ -10,6 +10,16 @@ ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
 sys.path.insert(0, ICI)
 from mosquees_donnees import http, vignette  # noqa: E402
 from pages_nouvelles import LIEUX_SAINTS, PAS_MOSQUEES  # noqa: E402
+# § 94 (19/12/2026) : adresse avec accents / arabe / espaces encodée avant la lecture (urllib refuse le non-ASCII).
+# Bloc commun : outils communs/envoi-robot/porte94.py ; vérifié par controle_robots.py --local.
+import urllib.request as _ur94  # noqa: E402
+if not getattr(_ur94.Request, "_ascii94", False):
+    from urllib.parse import quote as _q94
+
+    def _req94(self, url, *a, _init=_ur94.Request.__init__, **k):
+        _init(self, url if not isinstance(url, str) or url.isascii() else _q94(url, safe=":/?&=%#+,;~()!*@$[]'"), *a, **k)
+    _ur94.Request.__init__ = _req94
+    _ur94.Request._ascii94 = True
 
 LANGUES = ["fr", "ar", "en", "tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"]
 MINI_ARTICLES = 25          # au moins 25 articles Wikipédia : les mosquées vraiment connues
