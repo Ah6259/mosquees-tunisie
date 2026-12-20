@@ -27,7 +27,7 @@ import lastmod  # noqa: E402  (dates honnêtes du plan du site, outil commun, 25
 import gouvernorats  # noqa: E402  (gouvernorat de chaque lieu d'après sa position, 28/11/2026)
 
 PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"   # 1 pixel transparent (diaporama, 19/11/2026)
-VERSION = "20261218a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261220a"          # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 titre_seo, desc_seo = PL.titre_seo, PL.desc_seo     # LANGUES.LIENS (10/12/2026) : titre <= 60 (70 ar/ur), description <= 155, sans « … »
@@ -40,7 +40,7 @@ NOM_LANGUE = {"fr": "Français", "ar": "العربية", "en": "English", "tr": 
               "ru": "Русский", "vi": "Tiếng Việt", "th": "ไทย", "tl": "Filipino", "sv": "Svenska", "ro": "Română"}
 CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
        "font-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://commons.wikimedia.org https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cdnjs.cloudflare.com https://prix-eaux-tunisie.goatcounter.com; "
-       "frame-src https://www.youtube-nocookie.com; connect-src 'self' https://prix-eaux-tunisie.goatcounter.com https://formspree.io https://docs.google.com https://query.wikidata.org "
+       "frame-src https://www.youtube-nocookie.com; connect-src 'self' https://prix-eaux-tunisie.goatcounter.com https://formspree.io https://api-email.clicvia.com https://docs.google.com https://query.wikidata.org "
        "https://maps.mail.ru https://overpass-api.de https://overpass.kumi.systems https://overpass.private.coffee https://overpass.openstreetmap.fr https://nominatim.openstreetmap.org; object-src 'none'; base-uri 'self'; "
        "form-action 'self' https://formspree.io https://docs.google.com")
 GRANDES = G1 + G2 + G3 + G4
