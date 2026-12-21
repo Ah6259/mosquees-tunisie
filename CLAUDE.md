@@ -14,6 +14,10 @@
   à la main → modifier `tools/construire.py`, `tools/gabarits/*.html` ou `tools/contenu_grandes_*.py` (textes des grandes mosquées,
   8 langues), puis `python tools/construire.py`. L'accueil `index.html` est écrit à la main (la grille des grandes mosquées
   entre `<!-- grandes:debut -->` et `<!-- grandes:fin -->` est refaite par construire.py).
+- **21/12/2026 (§ 84, § 96) : les pages .html fabriquées (5 397 : 20 dossiers de langue, mosquee/, mosquee-monde/, pages des gabarits,
+  video/) ne sont PLUS dans git (.gitignore) ; seuls index.html, 404.html et tools/ restent suivis. Le robot `publier.yml` les construit
+  (tools/construire.py), teste et met le site en ligne (GitHub Pages « GitHub Actions ») après chaque envoi ; donnees.yml et
+  signalements.yml le lancent après leur enregistrement. Sur le PC : jamais construire dans le dépôt (essai hors dépôt, § 96).**
 - Une seule version `?v=` : `VERSION` dans `tools/construire.py`, à changer à chaque modification de `assets/`.
 - Langues : spans `data-l="fr|ar|en"` + `assets/langues.js` (tr, id, ur, de, es ; clé = texte français exact) ; mémoire
   `langue-mosquees` (8 langues), la clé partagée `langue` ne reçoit que fr/ar. Tout texte français ajouté doit être traduit

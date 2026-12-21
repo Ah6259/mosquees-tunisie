@@ -1,3 +1,10 @@
 node_modules/
 __pycache__/
 tools/_icone/
+# § 84 + § 96 (21/12/2026) : pages .html FABRIQUÉES par tools/construire.py, plus gardées dans git ; le robot publier.yml les construit
+# et met le site en ligne. Restent suivis : l'accueil (écrit à la main), 404.html et les fichiers de tools/.
+*.html
+!/index.html
+!/404.html
+!/tools/**/*.html
+_site/

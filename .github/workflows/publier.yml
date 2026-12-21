@@ -1,0 +1,74 @@
+# § 84 + § 96 (21/12/2026, carnet des défauts « taille-mosquees-tunisie-pages-dans-git ») : les 5 401 pages FABRIQUÉES (.html des
+# 20 dossiers de langue, mosquee/, mosquee-monde/, pages tirées de tools/gabarits/, video/) ne sont plus gardées dans git (.gitignore).
+# Ce robot les construit (tools/construire.py), les teste et met le site en ligne par GitHub Pages « GitHub Actions » (même méthode que
+# les annuaires). Il part après chaque envoi du PC ou du téléphone, à la main, et quand un robot qui enregistre (donnees.yml,
+# signalements.yml) le lance par « gh workflow run publier.yml » (un envoi fait par un robot ne déclenche pas les autres robots).
+# Dépôt public = minutes gratuites.
+name: publier
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: publier-site
+  cancel-in-progress: true   # un nouvel envoi remplace le précédent (le site publié = le dernier état)
+env:
+  TZ: Africa/Tunis
+  PYTHONIOENCODING: utf-8
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Construire les pages
+        run: python tools/construire.py
+      - name: Tests (rien n'est publié si un test échoue)
+        run: |
+          npm install --no-save --no-package-lock jsdom
+          python tools/test_lieux.py
+          node tools/test_site.mjs
+          node tools/test_sw.mjs
+      - name: Fichiers publics (tout le dépôt construit, sauf .git, .github et node_modules, comme la publication depuis la branche)
+        run: |
+          mkdir _site
+          tar -c --exclude=./.git --exclude=./.github --exclude=./node_modules --exclude=./_site --exclude='__pycache__' . | tar -x -C _site
+          n=$(find _site -name '*.html' | wc -l)
+          echo "Pages .html publiées : $n"
+          test -f _site/index.html && test -f _site/404.html && test -f _site/CNAME && test -f _site/sitemap.xml && test -f _site/robots.txt
+          test -f _site/ar/index.html && test -f _site/grandes-mosquees/index.html && test -f _site/a-propos/index.html
+          if [ "$n" -lt 5000 ]; then echo "::error::Seulement $n pages construites (5 401 attendues) : rien n'est publié"; exit 1; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Attendre une publication deja en cours
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for i in $(seq 1 40); do
+            d=$(gh api "repos/${{ github.repository }}/deployments?environment=github-pages&per_page=1" -q '.[0].id' 2>/dev/null || true)
+            e=$(test -n "$d" && gh api "repos/${{ github.repository }}/deployments/$d/statuses?per_page=1" -q '.[0].state' 2>/dev/null || true)
+            case "$e" in in_progress|queued|pending) echo "Une autre publication est en cours ($e), attente 20 s"; sleep 20;; *) echo "Aucune publication en cours"; exit 0;; esac
+          done; echo "Attente terminée"
+      - name: Mise en ligne
+        id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Attendre avant le second essai
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 60
+      - name: Mise en ligne (second essai)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
