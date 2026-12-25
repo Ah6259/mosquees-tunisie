@@ -1,4 +1,83 @@
 {
+ "haram_23": {
+  "groupe": "haram",
+  "qid": "Q428858",
+  "nature": "sahih",
+  "sources": [
+   [
+    "Coran 17:1 (quran.com)",
+    "https://quran.com/17/1"
+   ],
+   [
+    "Sahih al-Bukhari 3887",
+    "https://sunnah.com/bukhari:3887"
+   ]
+  ]
+ },
+ "haram_24": {
+  "groupe": "haram",
+  "qid": "Q428858",
+  "nature": "sahih",
+  "sources": [
+   [
+    "Sahih al-Bukhari 3886",
+    "https://sunnah.com/bukhari:3886"
+   ],
+   [
+    "Sahih Muslim 172",
+    "https://sunnah.com/muslim:172"
+   ],
+   [
+    "IslamQA (Fath al-Bari, Ibn Hajar)",
+    "https://islamqa.org/hanafi/hadithanswers/122577/"
+   ]
+  ]
+ },
+ "aqsa_14": {
+  "groupe": "aqsa",
+  "qid": "Q12192963",
+  "nature": "sahih",
+  "sources": [
+   [
+    "Sahih Muslim 162",
+    "https://sunnah.com/muslim:162a"
+   ],
+   [
+    "Sahih Muslim 172",
+    "https://sunnah.com/muslim:172"
+   ]
+  ]
+ },
+ "aqsa_15": {
+  "groupe": "aqsa",
+  "qid": "Q12192963",
+  "nature": "sahih",
+  "sources": [
+   [
+    "Sahih al-Bukhari 3887",
+    "https://sunnah.com/bukhari:3887"
+   ],
+   [
+    "Sahih Muslim 162",
+    "https://sunnah.com/muslim:162a"
+   ]
+  ]
+ },
+ "aqsa_16": {
+  "groupe": "aqsa",
+  "qid": "Q12192963",
+  "nature": "sahih",
+  "sources": [
+   [
+    "Sahih al-Bukhari 3887",
+    "https://sunnah.com/bukhari:3887"
+   ],
+   [
+    "Sahih Muslim 162",
+    "https://sunnah.com/muslim:162a"
+   ]
+  ]
+ },
  "haram_2": {
   "groupe": "haram",
   "qid": "Q428858",
@@ -1909,6 +1988,70 @@
    [
     "Wikipedia",
     "https://en.wikipedia.org/wiki/Al-Mazari"
+   ]
+  ]
+ },
+ "kairouan_9": {
+  "groupe": "kairouan",
+  "qid": "",
+  "nature": "fait",
+  "sources": [
+   [
+    "Qantara",
+    "https://www.qantara-med.org/public/show_document.php?do_id=640"
+   ],
+   [
+    "Archnet",
+    "https://archnet.org/sites/3763"
+   ],
+   [
+    "AramcoWorld 1998",
+    "https://archive.aramcoworld.com/issue/199803/the.masterpiece.minbar.htm"
+   ],
+   [
+    "The Met",
+    "https://www.metmuseum.org/art/collection/search/449017"
+   ],
+   [
+    "Fondazione Zeri (Garrigues)",
+    "https://catalogo.fondazionezeri.unibo.it/entry/work/109279/Maestranze%20sec.%20IX%2C%20Minbar%20della%20Grande%20Moschea"
+   ]
+  ]
+ },
+ "zitouna_8": {
+  "groupe": "zitouna",
+  "qid": "",
+  "nature": "fait",
+  "sources": [
+   [
+    "Wikipedia (Daoulatli, 2018)",
+    "https://en.wikipedia.org/wiki/Al-Zaytuna_Mosque"
+   ]
+  ]
+ },
+ "koutoubia_1": {
+  "groupe": "koutoubia",
+  "qid": "Q1137533",
+  "nature": "fait",
+  "sources": [
+   [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Minbar_of_the_Kutubiyya_Mosque"
+   ],
+   [
+    "The Met",
+    "https://www.metmuseum.org/met-publications/the-minbar-from-the-kutubiyya-mosque"
+   ]
+  ]
+ },
+ "hebron_1": {
+  "groupe": "hebron",
+  "qid": "Q204200",
+  "nature": "fait",
+  "sources": [
+   [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Minbar_of_the_Ibrahimi_Mosque"
    ]
   ]
  }

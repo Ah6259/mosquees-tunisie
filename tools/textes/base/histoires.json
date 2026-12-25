@@ -1848,5 +1848,95 @@
   "fr": "Les grandes mosquées du monde",
   "ar": "الجوامع الكبرى في العالم",
   "en": "The great mosques of the world"
+ },
+ "haram_23_t": {
+  "fr": "L'Isra : le départ de La Mecque",
+  "ar": "الإسراء: الانطلاق من مكة",
+  "en": "The Isra: leaving Mecca"
+ },
+ "haram_23_r": {
+  "fr": "Une nuit, avant l'hégire, le Prophète ﷺ était couché près de la Kaaba, dans le Hijr. Al-Bukhari rapporte que sa poitrine fut ouverte, son cœur lavé dans un bassin d'or rempli de foi, puis remis en place. On lui amena al-Bouraq, une monture blanche, plus petite qu'un mulet et plus grande qu'un âne, dont chaque pas allait aussi loin que son regard. Avec l'ange Jibril (Gabriel), il fut emmené de la Mosquée sacrée à la mosquée al-Aqsa : c'est l'Isra, le voyage de nuit (sourate 17, verset 1).",
+  "ar": "في ليلة قبل الهجرة كان النبي ﷺ مضطجعًا قرب الكعبة، في الحِجر. وروى البخاري أن صدره شُقّ، وغُسل قلبه في طست من ذهب مملوء إيمانًا، ثم أُعيد إلى مكانه. وجيء إليه بالبراق، وهو دابة بيضاء دون البغل وفوق الحمار، تبلغ خطوته منتهى بصره. ومعه جبريل أُسري به من المسجد الحرام إلى المسجد الأقصى: وهذا هو الإسراء (سورة الإسراء، الآية 1).",
+  "en": "One night, before the Hijra, the Prophet ﷺ was lying near the Kaaba, in the Hijr. Al-Bukhari reports that his chest was opened, his heart washed in a gold basin filled with faith, then put back. He was brought al-Buraq, a white mount smaller than a mule and larger than a donkey, whose every stride reached as far as it could see. With the angel Jibril (Gabriel), he was taken from the Sacred Mosque to al-Aqsa Mosque: this is the Isra, the journey by night (surah 17, verse 1)."
+ },
+ "haram_24_t": {
+  "fr": "Le retour : Jérusalem décrite aux Qouraychites",
+  "ar": "العودة: وصف بيت المقدس لقريش",
+  "en": "The return: Jerusalem described to Quraysh"
+ },
+ "haram_24_r": {
+  "fr": "Quand le Prophète ﷺ raconta son voyage, les Qouraychites ne le crurent pas. Ils l'interrogèrent sur des détails de Bayt al-Maqdis (Jérusalem) qu'il n'avait pas retenus, et il en fut très peiné. Alors qu'il se tenait dans le Hijr, près de la Kaaba, Allah fit paraître Jérusalem devant ses yeux, et il répondit à leurs questions en la regardant (al-Bukhari et Muslim). La date du voyage n'est pas établie : le 27 rajab est la plus connue, mais les savants ont donné plus de dix avis.",
+  "ar": "لما أخبر النبي ﷺ برحلته كذّبته قريش. وسألوه عن أشياء من بيت المقدس لم يكن قد حفظها، فاشتدّ عليه ذلك. وبينما هو قائم في الحِجر قرب الكعبة أظهر الله له بيت المقدس أمام عينيه، فأخذ يجيبهم وهو ينظر إليه (البخاري ومسلم). أما تاريخ الرحلة فغير ثابت: ليلة 27 رجب هي الأشهر، لكن للعلماء في ذلك أكثر من عشرة أقوال.",
+  "en": "When the Prophet ﷺ told of his journey, Quraysh did not believe him. They asked about details of Bayt al-Maqdis (Jerusalem) that he had not kept in mind, and this distressed him greatly. As he stood in the Hijr, near the Kaaba, Allah made Jerusalem appear before his eyes, and he answered them while looking at it (al-Bukhari and Muslim). The date of the journey is not established: 27 Rajab is the best known, but scholars have given more than ten opinions."
+ },
+ "aqsa_14_t": {
+  "fr": "L'Isra : l'arrivée à al-Aqsa",
+  "ar": "الإسراء: الوصول إلى الأقصى",
+  "en": "The Isra: arriving at al-Aqsa"
+ },
+ "aqsa_14_r": {
+  "fr": "Selon Sahih Muslim, le Prophète ﷺ arriva à Bayt al-Maqdis sur al-Bouraq et l'attacha à l'anneau où les prophètes attachaient leur monture. Il entra dans la mosquée et y pria deux rakaas. Puis Jibril lui présenta un récipient de vin et un récipient de lait : il choisit le lait, le choix de la nature saine (fitra). Un autre hadith de Muslim raconte qu'il vit Moïse, Jésus et Abraham en prière, puis qu'il dirigea la prière des prophètes.",
+  "ar": "في صحيح مسلم أن النبي ﷺ وصل إلى بيت المقدس على البراق، فربطه بالحلقة التي كان الأنبياء يربطون بها دوابهم. ودخل المسجد فصلى فيه ركعتين. ثم قدّم له جبريل إناءً من خمر وإناءً من لبن، فاختار اللبن، وهو اختيار الفطرة. وفي حديث آخر عند مسلم أنه رأى موسى وعيسى وإبراهيم يصلّون، ثم أمّ الأنبياء في الصلاة.",
+  "en": "According to Sahih Muslim, the Prophet ﷺ reached Bayt al-Maqdis on al-Buraq and tied it to the ring where the prophets used to tie their mounts. He entered the mosque and prayed two rak'as there. Jibril then offered him a vessel of wine and a vessel of milk: he chose the milk, the choice of sound human nature (fitra). Another hadith in Muslim says he saw Moses, Jesus and Abraham praying, then led the prophets in prayer."
+ },
+ "aqsa_15_t": {
+  "fr": "Le Mi'raj : les sept cieux",
+  "ar": "المعراج: السماوات السبع",
+  "en": "The Mi'raj: the seven heavens"
+ },
+ "aqsa_15_r": {
+  "fr": "Le Prophète ﷺ monta ensuite au ciel avec Jibril : c'est le Mi'raj, l'ascension. À chaque ciel, des prophètes l'accueillirent : Adam au premier, Jésus et Jean (Yahya) au deuxième, Joseph au troisième, Idris au quatrième, Aaron au cinquième, Moïse au sixième et Abraham au septième, adossé à al-Bayt al-Ma'mur, où entrent chaque jour soixante-dix mille anges qui n'y reviennent plus. Il atteignit enfin Sidrat al-Muntaha, le lotus de la limite. Récit rapporté par al-Bukhari et Muslim.",
+  "ar": "ثم صعد النبي ﷺ إلى السماء مع جبريل: وهذا هو المعراج. وفي كل سماء رحّب به أنبياء: آدم في الأولى، وعيسى ويحيى في الثانية، ويوسف في الثالثة، وإدريس في الرابعة، وهارون في الخامسة، وموسى في السادسة، وإبراهيم في السابعة مسندًا ظهره إلى البيت المعمور، الذي يدخله كل يوم سبعون ألف ملك لا يعودون إليه. ثم بلغ سدرة المنتهى. رواه البخاري ومسلم.",
+  "en": "The Prophet ﷺ then rose to heaven with Jibril: this is the Mi'raj, the ascension. In each heaven, prophets welcomed him: Adam in the first, Jesus and John (Yahya) in the second, Joseph in the third, Idris in the fourth, Aaron in the fifth, Moses in the sixth and Abraham in the seventh, leaning against al-Bayt al-Ma'mur, which seventy thousand angels enter each day, never to return. He finally reached Sidrat al-Muntaha, the lote tree of the boundary. Reported by al-Bukhari and Muslim."
+ },
+ "aqsa_16_t": {
+  "fr": "De cinquante prières à cinq",
+  "ar": "من خمسين صلاة إلى خمس",
+  "en": "From fifty prayers to five"
+ },
+ "aqsa_16_r": {
+  "fr": "Cette nuit-là, Allah prescrivit cinquante prières par jour. En redescendant, le Prophète ﷺ passa près de Moïse, qui lui conseilla de demander un allègement, car sa communauté ne pourrait pas le supporter. Il retourna plusieurs fois vers son Seigneur, jusqu'à ce qu'il n'en reste que cinq. Moïse lui conseilla d'y retourner encore, mais il eut honte de demander davantage. Ces cinq prières comptent comme cinquante. Hadith authentique (al-Bukhari et Muslim).",
+  "ar": "في تلك الليلة فرض الله خمسين صلاة في اليوم. وعند نزوله مرّ النبي ﷺ بموسى، فنصحه أن يسأل التخفيف لأن أمته لا تطيق ذلك. فرجع إلى ربه مرات حتى بقيت خمس صلوات. ونصحه موسى بالرجوع مرة أخرى، لكنه استحيا أن يسأل أكثر. وهذه الصلوات الخمس تُحسب بخمسين. حديث صحيح (البخاري ومسلم).",
+  "en": "That night, Allah prescribed fifty prayers a day. On his way down, the Prophet ﷺ passed by Moses, who advised him to ask for less, because his community could not bear it. He went back to his Lord several times, until only five were left. Moses advised him to go back again, but he felt too ashamed to ask for more. These five prayers count as fifty. Authentic hadith (al-Bukhari and Muslim)."
+ },
+ "kairouan_9_t": {
+  "fr": "Le plus ancien minbar, en chiffres",
+  "ar": "أقدم منبر بالأرقام",
+  "en": "The oldest minbar, in figures"
+ },
+ "kairouan_9_r": {
+  "fr": "Fait vers 862, sous l'émir aghlabide Abou Ibrahim Ahmed, ce minbar de teck compte plus de 300 pièces sculptées et assemblées, dont 90 petits panneaux rectangulaires, et onze marches. Il mesure 3,93 mètres de long et 3,31 mètres de haut. Le teck venait d'Asie. Son lieu de fabrication est discuté : selon plusieurs spécialistes, les panneaux furent sans doute sculptés en Irak, puis assemblés à Kairouan. Une photographie ancienne de Garrigues, photographe à Tunis, en garde l'image.",
+  "ar": "صُنع هذا المنبر من خشب الساج نحو سنة 862 في عهد الأمير الأغلبي أبي إبراهيم أحمد. ويضم أكثر من 300 قطعة منحوتة ومركّبة، منها 90 لوحًا مستطيلًا صغيرًا، وإحدى عشرة درجة. طوله 3.93 أمتار وارتفاعه 3.31 أمتار. وجاء خشب الساج من آسيا. أما مكان صنعه فمختلف فيه: يرى عدد من المختصين أن الألواح نُحتت على الأرجح في العراق ثم رُكّبت في القيروان. وتحفظ صورته لقطة قديمة للمصوّر غاريغ الذي عمل في تونس.",
+  "en": "Made around 862, under the Aghlabid emir Abu Ibrahim Ahmad, this teak minbar has more than 300 carved and assembled pieces, including 90 small rectangular panels, and eleven steps. It is 3.93 metres long and 3.31 metres high. The teak came from Asia. Where it was made is debated: several specialists think the panels were probably carved in Iraq, then assembled in Kairouan. An old photograph by Garrigues, a photographer in Tunis, preserves its image."
+ },
+ "zitouna_8_t": {
+  "fr": "Un autre minbar du IXe siècle",
+  "ar": "منبر آخر من القرن التاسع",
+  "en": "Another minbar from the 9th century"
+ },
+ "zitouna_8_r": {
+  "fr": "Le minbar de la Zitouna est l'un des plus anciens qui existent, après celui de Kairouan. Il est plus petit : 2,53 mètres sur 3,30. Seuls certains panneaux de ses côtés, aux motifs géométriques et végétaux, datent de l'époque aghlabide, au IXe siècle. Les autres ont été refaits au fil des restaurations, les derniers en 1583, au début de l'époque ottomane.",
+  "ar": "منبر جامع الزيتونة من أقدم المنابر الموجودة بعد منبر القيروان. وهو أصغر منه: 2.53 متر في 3.30 أمتار. ولا يعود إلى العهد الأغلبي، في القرن التاسع، سوى بعض ألواح جانبيه ذات الزخارف الهندسية والنباتية. أما الألواح الأخرى فأُعيد صنعها خلال الترميمات، وآخرها سنة 1583 في بداية العهد العثماني.",
+  "en": "The Zaytuna minbar is one of the oldest in existence, after that of Kairouan. It is smaller: 2.53 by 3.30 metres. Only some of its side panels, with geometric and plant motifs, date from the Aghlabid period, in the 9th century. The others were remade during later restorations, the last ones in 1583, early in the Ottoman period."
+ },
+ "koutoubia_1_t": {
+  "fr": "Un minbar venu de Cordoue en pièces",
+  "ar": "منبر جاء من قرطبة قطعًا",
+  "en": "A minbar that came from Córdoba in pieces"
+ },
+ "koutoubia_1_r": {
+  "fr": "En 1137, le souverain almoravide Ali ibn Youssouf fit commencer un grand minbar dans un atelier de Cordoue. Le travail aurait duré environ sept ans. Le minbar fut transporté en pièces et remonté à Marrakech, puis placé plus tard à la Koutoubia. Haut de 3,86 mètres, avec neuf marches, il sortait d'une pièce voisine du mihrab grâce à un mécanisme caché sous le sol. Il est aujourd'hui exposé au palais El Badi.",
+  "ar": "في سنة 1137 أمر الأمير المرابطي علي بن يوسف ببدء صنع منبر كبير في ورشة بقرطبة. ويُقدَّر أن العمل دام نحو سبع سنوات. نُقل المنبر قطعًا ثم رُكّب في مراكش، ووُضع لاحقًا في جامع الكتبية. ارتفاعه 3.86 أمتار وله تسع درجات، وكان يخرج من غرفة مجاورة للمحراب بآلية مخفية تحت الأرضية. وهو معروض اليوم في قصر البديع.",
+  "en": "In 1137, the Almoravid ruler Ali ibn Yusuf had work begun on a great minbar in a Córdoba workshop. It is thought to have taken about seven years. The minbar was shipped in pieces and reassembled in Marrakesh, then later placed in the Kutubiyya. Standing 3.86 metres high, with nine steps, it came out of a room beside the mihrab thanks to a mechanism hidden under the floor. It is now on display at the El Badi Palace."
+ },
+ "hebron_1_t": {
+  "fr": "Un minbar sauvé d'Ascalon",
+  "ar": "منبر نجا من عسقلان",
+  "en": "A minbar saved from Ascalon"
+ },
+ "hebron_1_r": {
+  "fr": "Ce minbar de bois sculpté fut commandé en 1091-1092 par le vizir fatimide Badr al-Jamali pour un sanctuaire d'Ascalon. En 1191, quand Saladin décida de démolir cette ville, il le fit transporter à la mosquée d'Ibrahim, à Hébron, où il se trouve toujours. Fait de nombreuses pièces de bois assemblées, c'est le plus ancien minbar conservé de ce style.",
+  "ar": "أمر بصنع هذا المنبر من الخشب المنحوت الوزير الفاطمي بدر الجمالي سنة 1091-1092 لمشهد في عسقلان. وفي سنة 1191، حين قرر صلاح الدين هدم تلك المدينة، نقله إلى المسجد الإبراهيمي في الخليل، وما زال فيه. وهو مصنوع من قطع خشبية كثيرة مركّبة، ويُعدّ أقدم منبر محفوظ من هذا الطراز.",
+  "en": "This carved wooden minbar was ordered in 1091-1092 by the Fatimid vizier Badr al-Jamali for a shrine in Ascalon. In 1191, when Saladin decided to demolish that city, he had it taken to the Ibrahimi Mosque in Hebron, where it still stands. Made of many pieces of wood fitted together, it is the oldest surviving minbar in this style."
  }
 }
