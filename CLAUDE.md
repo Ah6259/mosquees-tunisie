@@ -266,4 +266,5 @@
 - 9 histoires en 21 langues (`tools/textes/`, `histoires_sources.json`) : `haram_23`, `haram_24` (La Mecque : départ, retour), `aqsa_14` à `aqsa_16`
   (arrivée, sept cieux, cinq prières), `kairouan_9` (minbar en chiffres), `zitouna_8`, `koutoubia_1`, `hebron_1`. Sens de l'Isra : de la Mosquée
   sacrée VERS al-Aqsa (17:1). Récits en résumé (jamais présentés comme les mots du Prophète ﷺ), tirés de Bukhari 3886, 3887 et Muslim 162, 172 ;
-  date du voyage dite non établie. À faire relire par un connaisseur. VERSION 20261225a.
+  date du voyage dite non établie. Ahmed les GARDE en ligne (25/12, « tu peux les garder ») ;
+  relecture par un connaisseur souhaitée. VERSION 20261225a.
