@@ -268,3 +268,8 @@
   sacrée VERS al-Aqsa (17:1). Récits en résumé (jamais présentés comme les mots du Prophète ﷺ), tirés de Bukhari 3886, 3887 et Muslim 162, 172 ;
   date du voyage dite non établie. Ahmed les GARDE en ligne (25/12, « tu peux les garder ») ;
   relecture par un connaisseur souhaitée. VERSION 20261225a.
+
+## 31/12/2026 — partie COMMUNE des pages en 21 langues (module `outils communs/langues-21/` de projets-ahmed)
+- `tools/langues_commun.py`, `tools/gouvernorats.py`, `tools/gouvernorats_tn.json` = COPIES du module : NE JAMAIS LES MODIFIER ICI (module puis
+  `synchroniser.py`). `tools/pages_langues.py` ne garde que ce qui est propre au site (nom, accueil, `variante`) et fait `from langues_commun import *`.
+- Test qui bloque : `python tools/test_langues_commun.py` (tests.yml, empreinte `tools/langues-21.empreinte`). Avant / après : toutes les pages fabriquées identiques.
